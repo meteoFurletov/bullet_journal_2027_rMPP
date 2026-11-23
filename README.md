@@ -4,7 +4,7 @@ A new journal for reMarkable Paper Pro. The 2026 journal is the reference for th
 
 ## Page order
 
-1. Index
+1. [Index](balka/001-index/intent.md)
 2. Monthly logs
 3. Weekly reflections and plans
 4. Daily pages
