@@ -1,0 +1,13 @@
+# 2027 Bullet Journal
+
+A new journal for reMarkable Paper Pro. The 2026 journal is the reference for the review.
+
+## Page order
+
+1. Index
+2. Monthly logs
+3. Weekly reflections and plans
+4. Daily pages
+5. Project pages
+
+Start with the [2026 review](balka/2026-review.md) and work through the [todo list](balka/todo.md) one item at a time.
