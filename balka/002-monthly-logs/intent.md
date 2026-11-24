@@ -16,4 +16,4 @@ Nikita and the 2027 Bullet Journal PDF on reMarkable Paper Pro.
 
 ## Open questions
 
-Do I also want space for other tasks for the month on this page?
+None.
