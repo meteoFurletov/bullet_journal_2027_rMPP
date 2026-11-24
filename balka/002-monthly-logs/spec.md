@@ -1,13 +1,13 @@
 # Monthly Log design
 
-Draft for review. See the [Monthly logs intent](intent.md) and [shared journal design](../design.md).
+Draft for review. The monthly proof tests 6 mm spacing. See the [Monthly logs intent](intent.md) and [shared journal design](../design.md).
 
 ## Layout
 
-The month and year share a compact header above the dated log. Dates run down the left, with one full-width writing row per day. The dates align with consecutive rows of the [7 mm base grid](../design.md#base-grid). A divider after Sunday separates weeks. A short month ends on its last date.
+The month and year share a header above the dated log. Dates run down the left, with one full-width writing row per day. The dates use consecutive rows of the 6 mm grid, drawn edge to edge for this proof. Date numbers align to the same grid column. A rule on each Sunday writing row separates weeks. A short month ends on its last date.
 
-Three goal spaces share a row below the log. Brief guidelines under Goals explain how to use the dated entries and goal space. The compact header and footer leave room for all 31 dates on one page.
+The three goals each have a separate full-width writing row below the log. The goal numbers align with the date numbers. Goal lines and Sunday rules start and end at the same grid columns. Brief guidelines sit below the goals.
 
 ## Review
 
-Use January to review a full 31-day month. Check that each date has a clear writing row and that there is room for all three goals.
+Use January to check the 6 mm spacing on a full 31-day month and review the separate goal rows.
