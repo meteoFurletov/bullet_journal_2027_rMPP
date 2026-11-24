@@ -1,14 +1,14 @@
-# Intent: Keep project work together
+# Intent: Keep projects within reach
 
 Author: Codex. Date: 2026-11-24.
 
 ## Problem
 
-The 2026 journal has no dedicated project section. I want a place to keep the plans, tasks, and notes for a project together so I can pick it up again later.
+I forget to check my projects. I want to see a way back to them whenever I open my daily log.
 
 ## Proposed outcome
 
-I open Project pages from the [front index](../001-index/intent.md). I start each project with its name and what I want to achieve. I keep its plans, tasks, and notes on its own pages and add more space as the project grows.
+I can open Project pages from [any daily page](../004-daily-pages/intent.md) or from the [front index](../001-index/intent.md). The section gives me open writing space to manage each project in my own way.
 
 ## Affected users and systems
 
@@ -16,4 +16,4 @@ Nikita and the 2027 Bullet Journal PDF on reMarkable Paper Pro.
 
 ## Open questions
 
-Do I want a handwritten list of projects at the start of the section so I can find individual projects as I add them?
+None.
