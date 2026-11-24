@@ -2,7 +2,7 @@
 
 Draft for review. See the [weekly intent](intent.md) and [shared journal design](../design.md).
 
-Each week has an Action Plan followed by a Reflection. Both pages use the shared edge-to-edge 7 mm grid. The title sits on the second grid row below the top edge. The week number and date range sit two grid rows below it. The middle of the page is open for writing.
+Each week has an Action Plan followed by a Reflection. Both pages use the shared edge-to-edge 7 mm grid. Use **Week X Action Plan** and **Week X Reflection** as titles. On the same grid row, align the date range to the right and format it as **dd/mm - dd/mm**, such as **28/12 - 03/01**. The middle of the page is open for writing.
 
 Guidelines use grid rows at the bottom. The guideline of the Action Plan asks me to choose work I can do that week and mark up to three priorities. The Reflection guideline asks what helped, what got in the way, and which unfinished tasks are worth carrying forward.
 
