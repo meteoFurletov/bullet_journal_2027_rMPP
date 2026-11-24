@@ -4,9 +4,9 @@ Draft for review. See the [Monthly logs intent](intent.md) and [shared journal d
 
 ## Layout
 
-The month and year share a compact header above the first grid row. Dates run down the left, with one full-width writing row per day. The dates align with consecutive rows of the [7 mm base grid](../design.md#base-grid). A divider after Sunday separates weeks. A short month ends on its last date.
+The month and year share a compact header above the dated log. Dates run down the left, with one full-width writing row per day. The dates align with consecutive rows of the [7 mm base grid](../design.md#base-grid). A divider after Sunday separates weeks. A short month ends on its last date.
 
-Three goal spaces share a row below the log. Brief guidelines under Goals explain how to use the dated entries and goal space. The header and footer use the space above and below the grid to fit all 31 dates on one page.
+Three goal spaces share a row below the log. Brief guidelines under Goals explain how to use the dated entries and goal space. The compact header and footer leave room for all 31 dates on one page.
 
 ## Review
 
