@@ -2,8 +2,8 @@
 
 Draft for review. See the [weekly intent](intent.md) and [shared journal design](../design.md).
 
-Each week has an Action Plan followed by a Reflection. Both pages use the shared edge-to-edge 7 mm grid. The title sits at the same height as the Monthly Log heading. The week number and date range sit just below it. The middle of the page is open for writing.
+Each week has an Action Plan followed by a Reflection. Both pages use the shared edge-to-edge 7 mm grid. The title sits on the second grid row below the top edge. The week number and date range sit two grid rows below it. The middle of the page is open for writing.
 
-A guideline at the bottom of the Action Plan asks me to choose work I can do that week and mark up to three priorities. The Reflection guideline asks what helped, what got in the way, and which unfinished tasks are worth carrying forward.
+Guidelines use grid rows at the bottom. The guideline of the Action Plan asks me to choose work I can do that week and mark up to three priorities. The Reflection guideline asks what helped, what got in the way, and which unfinished tasks are worth carrying forward.
 
 Review the Week 1 pages to check the date range across the year boundary and the space available for writing.

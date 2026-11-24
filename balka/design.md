@@ -10,7 +10,7 @@ Design the 2027 pages around the accepted intents, Newsreader, and the shared do
 
 Use the 2026 PDF canvas of 1620 × 2160 points. Draw the same dot grid first on every page, including indexes, logs, Kanban boards, and notes pages. Start at the top-left corner of the canvas and continue to the page edges. Space dots 63 PDF points center to center in both directions, approximately 7 mm when the page fills the Paper Pro display. Use 120 points of toolbar clearance for page content. [2026 settings](https://github.com/meteoFurletov/bullet_journal_2026_rMPP/blob/main/bujo/config.py)
 
-Use the grid to align page elements. Draw headings, writing lines, scales, and navigation over it.
+Place text baselines on horizontal grid rows. Anchor left- and right-aligned text to vertical grid columns. Center labels inside their cells when the layout calls for it, as with Monthly Log numbers. Place writing lines, scales, and navigation on the grid.
 
 ## Type
 
