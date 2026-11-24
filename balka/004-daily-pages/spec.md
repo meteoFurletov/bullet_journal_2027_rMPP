@@ -4,9 +4,9 @@ Draft for review. See the [Daily pages intent](intent.md) and the [shared journa
 
 ## Layout
 
-The weekday sits on the left. The date uses dd/mm and sits with the week number on the right of the same line. The Monthly Log, Weekly Action Plan, and Projects shortcuts share a grid row below the heading. The navigation draft places Index at the bottom right, in the same position as on the weekly pages.
+The weekday, date in dd/mm format, and week number are left-aligned. Index, Monthly Log, Weekly Action Plan, and Projects stack at the upper right.
 
-Two unlabeled scales sit on the row below the shortcuts. Each has a label line on a grid row and four empty circles. The circles sit between grid columns so their centers stay clear. The [base grid](../design.md#base-grid) runs under the header and fills the open writing area.
+Two unlabeled scales stack beneath the date. Each has four empty circles. The [base grid](../design.md#base-grid) runs beneath the header and fills the writing area.
 
 ## Navigation
 
