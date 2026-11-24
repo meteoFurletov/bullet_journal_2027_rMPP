@@ -4,7 +4,7 @@ Draft for review. See the [Daily pages intent](intent.md) and the [shared journa
 
 ## Layout
 
-The weekday and full date sit at the upper left. The week number follows the date. Four text shortcuts sit at the upper right. Two unlabeled scales share the row below the header. Each has space for a handwritten label and four empty circles. The 45-unit dot grid starts below the scales and fills the writing area.
+The weekday and full date sit at the upper left. The week number follows the date. Four text shortcuts sit at the upper right. Two unlabeled scales share the row below the header. Each has space for a handwritten label and four empty circles. The dot grid follows the [shared spacing](../design.md) and fills the writing area below the scales.
 
 ## Navigation
 
