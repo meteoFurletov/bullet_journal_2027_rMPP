@@ -8,7 +8,7 @@ I want to open a specific month, week, or day without scrolling through the PDF.
 
 ## Proposed outcome
 
-The journal opens on the **Months & Weeks** index. I tap a month to open its monthly log or a week to open its weekly plan. I can switch to the **Daily Logs** index to open any date. A **Project pages** link opens that section.
+The journal opens on the **Months & Weeks** index. I tap a month to open its monthly log or a week to open its weekly plan. I can switch to the **Daily Logs** index to open any date. A **Projects** link opens the Projects index.
 
 ## Affected users and systems
 

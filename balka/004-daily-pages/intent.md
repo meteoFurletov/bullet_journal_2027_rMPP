@@ -12,7 +12,7 @@ Every date in 2027 has a page in the daily section. Each page shows the weekday,
 
 Each daily page has two scales with four empty circles each. I choose what to track with each scale, such as how I feel or how engaged I am in my work.
 
-I can tap links to open the front index, the Monthly Log for the date, that week's Weekly Action Plan, or the Project pages section.
+I can tap links to open the front index, the Monthly Log for the date, that week's Weekly Action Plan, or the Projects index.
 
 ## Affected users and systems
 
