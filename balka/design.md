@@ -10,7 +10,7 @@ Use the 2026 PDF canvas of 1620 × 2160 points. Start with the 45-unit dot grid 
 
 ## Type
 
-Use Anthropic Serif at the 2026 sizes. Start with a stronger weight for titles and a regular weight for dates, shortcuts, and guidelines. The daily-page proof needs a font file available for PDF embedding.
+Use Newsreader at the 2026 sizes. Use Semibold for titles and Regular for dates, shortcuts, and guidelines.
 
 | Role | Size in PDF points |
 | --- | ---: |
@@ -22,7 +22,7 @@ Use Anthropic Serif at the 2026 sizes. Start with a stronger weight for titles a
 
 ## Review order
 
-1. Use one daily page set in Anthropic Serif to review the type, header, shortcut placement, scales, and writing space.
+1. Review the [daily-page design](004-daily-pages/spec.md) to settle the header, shortcut placement, scales, and writing space.
 2. Use a 31-day month to check room for entries, three goals, and guidelines.
 3. Apply the same decisions to the weekly pair, indexes, and project pages. Check that links are easy to spot and tap and that guidelines are easy to read on Paper Pro.
 
