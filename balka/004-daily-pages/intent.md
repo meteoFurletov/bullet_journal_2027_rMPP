@@ -8,7 +8,11 @@ In the 2026 journal, daily pages sit inside each week. I want to browse my daily
 
 ## Proposed outcome
 
-Every date in 2027 has a page in the daily section. Each page shows the day of the week and the date. An open dot grid gives me room for short tasks, events, and notes, with space for longer entries when I need it.
+Every date in 2027 has a page in the daily section. Each page shows the weekday, date, and week number. An open dot grid gives me room for tasks, events, and notes. When the page fills up, I add a page in reMarkable and continue writing.
+
+Each daily page has two scales with four empty circles each. I choose what to track with each scale, such as how I feel or how engaged I am in my work.
+
+I can tap links to open the front index, the Monthly Log for the date, or that week's Weekly Action Plan.
 
 ## Affected users and systems
 
@@ -16,4 +20,4 @@ Nikita and the 2027 Bullet Journal PDF on reMarkable Paper Pro.
 
 ## Open questions
 
-Where do I continue writing when a daily page fills up?
+None.
