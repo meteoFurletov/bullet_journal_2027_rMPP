@@ -4,9 +4,9 @@ Draft for review. See the [Daily pages intent](intent.md) and the [shared journa
 
 ## Layout
 
-The weekday sits on the left. The date, with a short month name and the week number, sits on the right of the same line. Four text shortcuts share the next row.
+The weekday sits on the left. The date, with a short month name and the week number, sits on the right of the same line. Four text shortcuts share a grid row below the heading.
 
-Two unlabeled scales sit on the row below the shortcuts. Each has space for a handwritten label and four empty circles. The circles sit between grid columns so their centers stay clear. The [base grid](../design.md#base-grid) runs under the header and fills the open writing area.
+Two unlabeled scales sit on the row below the shortcuts. Each has a label line on a grid row and four empty circles. The circles sit between grid columns so their centers stay clear. The [base grid](../design.md#base-grid) runs under the header and fills the open writing area.
 
 ## Navigation
 

@@ -1,6 +1,6 @@
 # Weekly page design
 
-Draft for review. See the [weekly intent](intent.md) and [shared journal design](../design.md).
+Layout accepted on 2026-11-24. See the [weekly intent](intent.md) and [shared journal design](../design.md).
 
 Each week has an Action Plan followed by a Reflection. Both pages use the shared edge-to-edge 7 mm grid. Use **Week X Action Plan** and **Week X Reflection** as titles. On the same grid row, align the date range to the right and format it as **dd/mm - dd/mm**, such as **28/12 - 03/01**. The middle of the page is open for writing.
 
