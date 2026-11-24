@@ -4,7 +4,9 @@ Draft for review. See the [Daily pages intent](intent.md) and the [shared journa
 
 ## Layout
 
-The weekday and full date sit at the upper left. The week number follows the date. Four text shortcuts sit at the upper right. Two unlabeled scales share the row below the header. Each has space for a handwritten label and four empty circles. The header and scales sit over the [base grid](../design.md#base-grid). The rest of the grid is open for writing.
+The weekday sits on the left. The date, with a short month name and the week number, sits on the right of the same line. Four text shortcuts share the next row.
+
+Two unlabeled scales sit on the row below the shortcuts. Each has space for a handwritten label and four empty circles. The circles sit between grid columns so their centers stay clear. The [base grid](../design.md#base-grid) runs under the header and fills the open writing area.
 
 ## Navigation
 
@@ -17,4 +19,4 @@ The weekday and full date sit at the upper left. The week number follows the dat
 
 ## Review
 
-Use Jan 1 to review the layout and confirm the Week 1 label. Verify the shortcuts and continuation-page workflow in a linked sample on Paper Pro.
+Use Jan 1 to review the layout and confirm the Week 1 label. Check the header also fits the longest weekday and date combinations. Verify the shortcuts and continuation-page workflow in a linked sample on Paper Pro.
