@@ -1,6 +1,6 @@
 # Index design
 
-Draft for review. See the [Index intent](intent.md) and [shared journal design](../design.md).
+Layout reviewed with Nikita on 2026-11-24. See the [Index intent](intent.md) and [shared journal design](../design.md).
 
 ## Months & Weeks
 
