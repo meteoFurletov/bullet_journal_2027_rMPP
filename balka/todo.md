@@ -2,4 +2,4 @@
 
 Questions to work through one at a time. Each item can become an intent after discussion.
 
-- [ ] **Project pages.** Explore what you want to track for a real project and how you would find individual projects as you add them. The [front index](001-index/intent.md) links to the section.
+No items.
