@@ -26,8 +26,8 @@ Use Newsreader at the 2026 sizes. Use Semibold for titles and Regular for dates,
 
 ## Review order
 
-1. Review the [daily-page design](004-daily-pages/spec.md) to settle the header, shortcut placement, scales, and writing space.
-2. Use a 31-day month to check room for entries, three goals, and guidelines.
-3. Apply the same decisions to the weekly pair, indexes, and project pages. Check that links are easy to spot and tap and that guidelines are easy to read on Paper Pro.
+1. Review the [index design](001-index/spec.md) with a full year of entries.
+2. Move through the other blocks in journal order. Use a 31-day month to check room for entries, three goals, and guidelines. Use the [daily-page design](004-daily-pages/spec.md) to settle the header, shortcuts, scales, and writing space.
+3. Check that links are easy to spot and tap and that guidelines are easy to read on Paper Pro.
 
 Keep shared design decisions here and link to them from the page designs. Review page-specific choices on the page where they affect writing or navigation.
