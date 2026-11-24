@@ -4,9 +4,13 @@ Draft for review.
 
 ## Starting point
 
-The 2026 journal uses Dosis throughout. Shortcuts take little space and the dot grid is the main writing area. The first 2027 preview added a second font family, color, tinted rows, and a separate navigation bar. It also made the date line smaller in proportion to the page. Start the new design with one font family, a plain background, and a clear title and date. Draw rules and grids where they guide writing or help find an entry. [2026 PDF](https://github.com/meteoFurletov/bullet_journal_2026_rMPP/blob/main/output/bujo_2026.pdf)
+The 2026 journal uses Dosis throughout. Shortcuts take little space and the dot grid is the main writing area. The first 2027 preview added a second font family, color, tinted rows, and a separate navigation bar. It also made the date line smaller in proportion to the page. Start the new design with one font family, a consistent dot grid, and a clear title and date. Add rules where they guide writing or help find an entry. [2026 PDF](https://github.com/meteoFurletov/bullet_journal_2026_rMPP/blob/main/output/bujo_2026.pdf)
 
-Use the 2026 PDF canvas of 1620 × 2160 points and the 120-point toolbar clearance. Space grid dots 63 PDF points center to center in both directions. This is approximately 7 mm when the page fills the Paper Pro display. [2026 settings](https://github.com/meteoFurletov/bullet_journal_2026_rMPP/blob/main/bujo/config.py)
+## Base grid
+
+Use the 2026 PDF canvas of 1620 × 2160 points and the 120-point toolbar clearance. Draw the same dot grid first on every page, including indexes, logs, Kanban boards, and notes pages. Start 120 points from the top and left edges and keep dots within the page margins. Space dots 63 PDF points center to center in both directions, approximately 7 mm when the page fills the Paper Pro display. [2026 settings](https://github.com/meteoFurletov/bullet_journal_2026_rMPP/blob/main/bujo/config.py)
+
+Use the grid to align page elements. Draw headings, writing lines, scales, and navigation over it.
 
 ## Type
 
