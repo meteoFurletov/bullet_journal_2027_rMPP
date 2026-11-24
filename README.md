@@ -6,7 +6,7 @@ A new journal for reMarkable Paper Pro. The 2026 journal is the reference for th
 
 1. [Index](balka/001-index/intent.md)
 2. [Monthly logs](balka/002-monthly-logs/intent.md)
-3. Weekly reflections and plans
+3. [Weekly reflections and plans](balka/003-weekly-reflections-and-plans/intent.md)
 4. Daily pages
 5. Project pages
 
