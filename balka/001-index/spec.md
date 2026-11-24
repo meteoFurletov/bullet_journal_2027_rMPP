@@ -4,12 +4,12 @@ Draft for review. See the [Index intent](intent.md) and [shared journal design](
 
 ## Months & Weeks
 
-The first page lists all 12 months on the left. Weeks run down two columns in date order. Each week shows its number and date range. A month opens its Monthly Log. A week opens its Weekly Action Plan. The header has links to Daily Logs and Projects.
+The first page has a Months section and a Weeks section, with space between them. Both use four aligned columns from January through December. Each column lists three months in the top section and their weeks below. A week belongs to the column for its first day in 2027. Each week shows its number and date range. A month opens its Monthly Log, and a week opens its Weekly Action Plan. The header has links to Daily Logs and Projects.
 
 ## Daily Logs
 
-The second page groups dates by month, with a small gap between months. Each month uses two rows, with dates 1 through 16 on the first row and the remaining dates on the second. Each date has a grid cell that opens its daily page. The header has links to Months & Weeks and Projects.
+Daily Logs uses two pages, January through June and July through December. Each shows six monthly calendars in two columns. The calendars run Monday through Sunday and leave a gap between months. Each date opens its daily page. The header links to the other half of the year, the front index, and Projects.
 
 ## Review
 
-Check that week numbers and date ranges are easy to scan across both columns. Check that each date has enough room to tap and that the first and last weeks link to the correct plans.
+Check that the month groups and week ranges are easy to scan in each column. Check that each date has enough room to tap and that the first and last weeks link to the correct plans.

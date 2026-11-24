@@ -4,7 +4,7 @@ Draft for review.
 
 ## Starting point
 
-The 2026 journal uses Dosis throughout. Shortcuts take little space and the dot grid is the main writing area. The first 2027 preview added a second font family, color, tinted rows, and a separate navigation bar. It also made the date line smaller in proportion to the page. Start the new design with one font family, a consistent dot grid, and a clear title and date. Add rules where they guide writing or help find an entry. [2026 PDF](https://github.com/meteoFurletov/bullet_journal_2026_rMPP/blob/main/output/bujo_2026.pdf)
+Design the 2027 pages around the accepted intents, Newsreader, and the shared dot grid. Leave space between groups so each is easy to scan and tap. Add rules where they guide writing or help find an entry.
 
 ## Base grid
 
@@ -14,7 +14,7 @@ Use the grid to align page elements. Draw headings, writing lines, scales, and n
 
 ## Type
 
-Use Newsreader at the 2026 sizes. Use Semibold for titles and Regular for dates, shortcuts, and guidelines.
+Use Newsreader. Use Semibold for titles and Regular for dates, shortcuts, and guidelines. Start with these sizes and check legibility on each page.
 
 | Role | Size in PDF points |
 | --- | ---: |
