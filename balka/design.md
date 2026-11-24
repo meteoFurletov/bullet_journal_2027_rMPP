@@ -10,7 +10,7 @@ Use the 2026 PDF canvas of 1620 × 2160 points. Start with the 45-unit dot grid 
 
 ## Type
 
-Use the 2026 sizes when comparing Dosis with Source Sans 3. The draft uses a stronger weight for titles and a regular weight for dates, shortcuts, and guidelines.
+Use Anthropic Serif at the 2026 sizes. Start with a stronger weight for titles and a regular weight for dates, shortcuts, and guidelines. The daily-page proof needs a font file available for PDF embedding.
 
 | Role | Size in PDF points |
 | --- | ---: |
@@ -22,8 +22,8 @@ Use the 2026 sizes when comparing Dosis with Source Sans 3. The draft uses a str
 
 ## Review order
 
-1. Pick the font from a proof that uses the same words, positions, and sizes for both families.
-2. Use one daily page to review the header, shortcut placement, scales, and writing space. Then use a 31-day month to check room for entries, three goals, and guidelines.
+1. Use one daily page set in Anthropic Serif to review the type, header, shortcut placement, scales, and writing space.
+2. Use a 31-day month to check room for entries, three goals, and guidelines.
 3. Apply the same decisions to the weekly pair, indexes, and project pages. Check that links are easy to spot and tap and that guidelines are easy to read on Paper Pro.
 
 Keep shared design decisions here and link to them from the page designs. Review page-specific choices on the page where they affect writing or navigation.
