@@ -11,3 +11,5 @@ A new journal for reMarkable Paper Pro. The 2026 journal is the reference for th
 5. [Project pages](balka/005-project-pages/intent.md)
 
 Start with the [2026 review](balka/2026-review.md) and work through the [todo list](balka/todo.md) one item at a time.
+
+See [Journal design](balka/design.md) for shared design decisions and the review order.
