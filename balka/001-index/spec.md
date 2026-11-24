@@ -8,7 +8,7 @@ The first page has a Months section and a Weeks section, with space between them
 
 ## Daily Logs
 
-Daily Logs uses two pages, January through June and July through December. Each shows six monthly calendars in two columns. The calendars run Monday through Sunday and leave a gap between months. Each date opens its daily page. The header links to the other half of the year, the front index, and Projects.
+Daily Logs uses two consecutive pages, January through June followed by July through December. I swipe between them and back to the front index. Each page shows six monthly calendars in two columns. The calendars run Monday through Sunday and leave a gap between months. Each date opens its daily page. Both headers link to Projects.
 
 ## Review
 
