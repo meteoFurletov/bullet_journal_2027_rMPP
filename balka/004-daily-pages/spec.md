@@ -4,9 +4,9 @@ Draft for review. See the [Daily pages intent](intent.md) and the [shared journa
 
 ## Layout
 
-Use a regular-weight, 108-point heading such as **January 1st 1.5**. The first number in **1.5** is the journal week. The second is the day index, from Monday (1) to Sunday (7). Index, Monthly, Weekly, and Projects stack at the right edge of the content area in 50-point type. The first shortcut shares the heading row.
+Use a regular-weight, 108-point heading such as **January 1st 1.5**. The first number in **1.5** is the journal week. The second is the day index, from Monday (1) to Sunday (7). Index, Monthly, Weekly, and Projects stack in 50-point type and align to the grid column 108 points from the right edge. The first shortcut shares the heading row.
 
-Two unlabeled scales sit side by side beneath the shortcuts. Each is a vertical column of four empty circles measuring approximately 7 mm across at full-page fit, with about 1 mm between neighboring circles. The [base grid](../design.md#base-grid) runs beneath the header and fills the writing area.
+Two unlabeled scales sit side by side beneath the shortcuts. Each is a vertical column of four empty circles measuring approximately 7 mm across at full-page fit, with one circle centered in each of four adjacent grid cells. The [base grid](../design.md#base-grid) runs beneath the header and fills the writing area.
 
 ## Navigation
 
