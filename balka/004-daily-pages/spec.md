@@ -4,17 +4,17 @@ Draft for review. See the [Daily pages intent](intent.md) and the [shared journa
 
 ## Layout
 
-The weekday, date in dd/mm format, and week number share a grid row, starting at the left. Use 108-point type for the weekday, 72 for the date and week number, and 50 for shortcuts. Index, Monthly Log, Weekly Action Plan, and Projects stack at the upper right.
+The weekday, date in dd/mm format, and week number share a grid row, starting at the left. Use 108-point type for the weekday, 72 for the date and week number, and 50 for shortcuts. Index, Monthly, Weekly, and Projects stack at the upper right. The first shortcut shares the heading row.
 
-Two unlabeled scales stack beneath the weekday. Each has four empty circles measuring approximately 7 mm across at full-page fit. The [base grid](../design.md#base-grid) runs beneath the header and fills the writing area.
+Two unlabeled scales stack beneath the weekday. Each has four empty circles measuring approximately 7 mm across at full-page fit, with about 1 mm between neighboring circles. The [base grid](../design.md#base-grid) runs beneath the header and fills the writing area.
 
 ## Navigation
 
 | Shortcut | Destination |
 | --- | --- |
 | Index | Months & Weeks index |
-| Monthly Log | The month containing the date |
-| Weekly Action Plan | The plan for the week containing the date |
+| Monthly | The month containing the date |
+| Weekly | The plan for the week containing the date |
 | Projects | Projects index |
 
 ## Review
