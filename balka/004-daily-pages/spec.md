@@ -1,22 +1,21 @@
 # Daily page design
 
-Draft for review. See the [Daily pages intent](intent.md) and the [shared journal design](../design.md).
+Layout accepted on 2026-11-27. See the [Daily pages intent](intent.md) and the [shared journal design](../design.md).
 
 ## Layout
 
-Use regular-weight, 72-point type for the date, week label, and all four shortcuts. The date and week label share a grid row, as in **January 1st · Week 1**. Index, Monthly, Weekly, and Projects align to the grid column 108 points from the right edge, with one grid row between baselines. The first shortcut shares the heading row.
-
-Two unlabeled scales sit side by side beneath the shortcuts. Each is a vertical column of four empty circles measuring approximately 7 mm across at full-page fit, with one circle centered in each of four adjacent grid cells. The [base grid](../design.md#base-grid) runs beneath the header and fills the writing area.
+The title is the full month name and ordinal date, such as **January 1st**. The subtitle shows the weekday in grey and links to the week and month, as in **Friday · Week 1 · January**. Two unlabeled scales sit at the right of the subtitle row. Each scale has four empty circles, one per cell, with one empty cell between the scales. The body is open dot grid for tasks, events, and notes.
 
 ## Navigation
 
-| Shortcut | Destination |
-| --- | --- |
-| Index | Months & Weeks index |
-| Monthly | The month containing the date |
-| Weekly | The plan for the week containing the date |
-| Projects | Projects index |
+| Link | Where | Destination |
+| --- | --- | --- |
+| Index | Header | Months & Weeks index |
+| Days | Header | Days index |
+| Projects | Header | Projects index |
+| Week X | Subtitle | The Action Plan for the week containing the date |
+| Month | Subtitle | The Monthly Log for the date |
 
 ## Review
 
-Use Jan 1 to review the layout and confirm the Week 1 label. Check that all 365 headings fit beside the link stack. Verify the shortcuts and continuation-page workflow in a linked sample on Paper Pro.
+Use Jan 1 to confirm the Week 1 label and Sep 30 to check a long heading. Verify the links and the continuation-page workflow on Paper Pro.
