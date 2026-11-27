@@ -275,7 +275,7 @@ def page_projects(c, n):
 
 
 NOTES_PAGES = 3
-BOARD = [("Backlog", 6), ("Next", 5), ("Doing", 5), ("Done", 5)]   # name, width in cells
+BOARD = [("Backlog", 5), ("Next", 5), ("Doing", 5), ("Done", 5)]   # name, width in cells
 
 
 def page_board(c, p):
@@ -287,7 +287,7 @@ def page_board(c, p):
         if k:
             rule(c, col, BODY_TOP, col, GUIDE_LAST - 2)
         col += w
-    rule(c, LEFT, BODY_TOP + 1, RIGHT, BODY_TOP + 1)
+    rule(c, LEFT, BODY_TOP + 1, col, BODY_TOP + 1)
     guidelines(c, ["Collect tasks in Backlog. Pull the ones to do soon into Next.",
                    "Move tasks right with the lasso tool. Keep three tasks or fewer in Doing."])
     c.showPage()

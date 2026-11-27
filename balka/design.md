@@ -98,7 +98,7 @@ Use Newsreader. There are five styles and no others.
 - **Weekly pages.** The body is open writing space.
 - **Daily page.** The body is open writing space. Two scales of four circles sit at the right of the subtitle row, with one cell between them.
 - **Projects index.** It has 12 slots, two cells each. A grey-ruled writing line follows each number. The number opens that board.
-- **Project board.** It is a Kanban board with four columns. Backlog is six cells wide, and Next, Doing, and Done are five cells each. A rule runs under the headings, and vertical rules run to cell row 29. Three notes pages follow each board.
+- **Project board.** It is a Kanban board with four columns. All four columns, Backlog, Next, Doing, and Done, are five cells wide, so the board spans columns 2 to 22. Equal columns of 21 cells would not land on dot columns. A rule runs under the headings, and vertical rules run to cell row 29. Three notes pages follow each board.
 
 ## 10. Page designs
 

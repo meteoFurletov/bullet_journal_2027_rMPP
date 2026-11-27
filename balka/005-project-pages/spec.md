@@ -8,7 +8,7 @@ The title is **Projects**, and the subtitle is **12 boards**. The Projects link 
 
 ## Board
 
-The title is **Project X**. I write the project name myself. The subtitle shows **Board** in grey and links to the first notes page. The body is a Kanban board with four columns: **Backlog** is six cells wide, and **Next**, **Doing**, and **Done** are five cells each. A rule runs under the headings, and vertical rules separate the columns. Guidelines at the bottom explain the flow. Tasks wait in Backlog, move to Next when they are due soon, and move right with the lasso tool. Doing holds three tasks or fewer.
+The title is **Project X**. I write the project name myself. The subtitle shows **Board** in grey and links to the first notes page. The body is a Kanban board with four columns: **Backlog**, **Next**, **Doing**, and **Done**. Each column is five cells wide, so the board spans columns 2 to 22. A rule runs under the headings, and vertical rules separate the columns. Guidelines at the bottom explain the flow. Tasks wait in Backlog, move to Next when they are due soon, and move right with the lasso tool. Doing holds three tasks or fewer.
 
 ## Notes
 
@@ -18,4 +18,4 @@ Each project uses four pages, so 12 projects use 48 pages.
 
 ## Review
 
-Check that 12 slots are enough for a year. Check that a five-cell column has room for short task entries.
+Check that 12 slots are enough for a year. Check that a five-cell column, about 35 mm wide, has room for short task entries.
