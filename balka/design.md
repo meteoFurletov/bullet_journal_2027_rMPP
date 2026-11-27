@@ -120,8 +120,8 @@ Each page design follows these rules and adds only what is specific to that page
 
 ## Preview
 
-Run `python3 preview/journal_preview.py preview/bujo-2027-design-preview.pdf` to render one sample of each page with working links. The script uses Newsreader from `preview/fonts/` when that folder has it. Otherwise it uses Crimson Text as a stand-in.
+Run `python3 preview/journal_preview.py bujo-2027.pdf` to build the whole linked journal. The script uses Newsreader from `preview/fonts/`. Add `--notes-sample` to render only a few pages for reviewing page notes.
 
 ## Review
 
-Load the preview PDF on Paper Pro. Check that the links are easy to tap with a finger and that the 30-point notes are readable. Write a full week of entries in the Monthly Log to test the eight-cell writing rows.
+Load the journal PDF on Paper Pro. Check that the links are easy to tap with a finger and that the 30-point notes are readable. Write a full week of entries in the Monthly Log to test the eight-cell writing rows.
