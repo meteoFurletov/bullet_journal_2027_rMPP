@@ -6,7 +6,7 @@ Layout accepted on 2026-11-27. See the [Index intent](intent.md) and [shared jou
 
 The journal opens on this page. Its title is **Months & Weeks**, and its subtitle is **2027**. The Index link in the header is grey.
 
-The body has a **Months** section and a **Weeks** section, one empty row apart. Both use four columns of five cells, starting at columns 2, 7, 12, and 17. Each column lists three months in the top section and their weeks below. A week belongs to the column for its first day in 2027. Each week shows a grey number and an ink date range, such as **1 Dec 28 – Jan 3**. A month opens its Monthly Log, and a week opens its Weekly Action Plan.
+The body has a **Months** section and a **Weeks** section, one empty row apart. Both use three columns of seven cells, starting at columns 2, 9, and 16. Each column lists four months in the top section and their weeks below. A week belongs to the column for its first day in 2027. Each week shows a grey number and an ink date range, such as **1 Dec 28 – Jan 3**. A month opens its Monthly Log, and a week opens its Weekly Action Plan.
 
 ## Days
 

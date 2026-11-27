@@ -39,7 +39,8 @@ def find_fonts():
 _REG, _SEMI = find_fonts()
 pdfmetrics.registerFont(TTFont("Reg", _REG))
 pdfmetrics.registerFont(TTFont("Semi", _SEMI))
-CAP = 0.62                        # cap height / size (Newsreader ~0.62)
+_CAP_FROM_FONT = pdfmetrics.getFont("Reg").face.capHeight / 1000
+CAP = _CAP_FROM_FONT               # cap height / size, read from the font
 
 INK = (0.13, 0.13, 0.13)
 GREY = (0.45, 0.45, 0.45)
@@ -185,15 +186,15 @@ def month_of_week(n):
 def page_index(c):
     c.bookmarkPage("index"); grid(c)
     header(c, "Months & Weeks", [("2027", None)], current="Index")
-    cols = [LEFT + 5 * k for k in range(4)]
+    cols = [LEFT + 7 * k for k in range(3)]       # Jan-Apr, May-Aug, Sep-Dec
     text(c, "heading", X(LEFT), BODY_TOP, "Months")
     for m in range(12):
-        col, r = cols[m // 3], BODY_TOP + 1 + m % 3
+        col, r = cols[m // 4], BODY_TOP + 1 + m % 4
         text(c, "label", X(col), r, MONTHS[m], dest=f"m{m + 1}")
-    text(c, "heading", X(LEFT), BODY_TOP + 5, "Weeks")
-    rows = [BODY_TOP + 6] * 4
+    text(c, "heading", X(LEFT), BODY_TOP + 6, "Weeks")
+    rows = [BODY_TOP + 7] * 3
     for n in range(1, 54):
-        q = (month_of_week(n) - 1) // 3
+        q = (month_of_week(n) - 1) // 4
         r = rows[q]; rows[q] += 1
         text(c, "meta", X(cols[q]), r, str(n))
         end = text(c, "label", X(cols[q] + 1), r, rng(week_start(n)))

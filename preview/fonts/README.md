@@ -1,1 +1,1 @@
-Put the static Newsreader font files here, such as `Newsreader-Regular.ttf` and `Newsreader-SemiBold.ttf`, from [Google Fonts](https://fonts.google.com/specimen/Newsreader).
+Newsreader Regular (weight 400, optical size 12) and SemiBold (weight 600, optical size 20) are static instances of the [Google Fonts variable font](https://github.com/google/fonts/tree/main/ofl/newsreader). They are licensed under the SIL Open Font License; see `OFL.txt`.

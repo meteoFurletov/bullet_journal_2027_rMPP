@@ -53,8 +53,8 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 
 ### October
 
-- Log what actually happened, not what should have. October gets an honest record, and that's enough.
-- Keep the goals gentle. If October gets heavy, one finished goal is a good month. You're doing fine.
+- Log what happened, not what should have. October gets an honest record, and that's enough.
+- Keep goals gentle. If October gets heavy, one finished goal is a good month. You're doing fine.
 
 ### November
 
@@ -78,7 +78,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 **Reflection**
 
 - What helped this week? What got in the way? Name one small thing worth repeating.
-- Migrate kindly: carry forward what still matters, cross out what doesn't. Crossing out is a decision.
+- Migrate kindly: carry forward what still matters, cross out the rest. Crossing out is a decision.
 
 ### Week 2 · Jan 4 – Jan 10
 
@@ -606,7 +606,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 **Reflection**
 
 - What gave you energy, even a little? What drained it? Both answers are useful.
-- If this week felt slow, that's November, not you. “Finish each day and be done with it.” — Emerson
+- Slow week? That's November, not you. “Finish each day and be done with it.” — Emerson
 
 ### Week 46 · Nov 8 – Nov 14
 
@@ -709,7 +709,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 ### January
 
 - **Fri 1** A clean notebook. Write one line about how you want this year to feel.
-- **Sat 2** Rapid log: • task, ○ event, – note. Short lines, fast pen.
+- **Sat 2** Rapid log: • for a task, a circle for an event, – for a note. Short lines, fast pen.
 - **Sun 3** Sunday. Tonight the Week 1 reflection is waiting. Ten quiet minutes is plenty.
 - **Mon 4** Monday. Look at this week's three stars before the inbox gets a vote.
 - **Tue 5** Write tasks as verbs. “Dentist” is a worry; “call the dentist” is a task.
@@ -728,7 +728,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - **Mon 18** Mondays go better with one small, certain win early on. Find yours.
 - **Tue 19** Big task feeling heavy? Write its first five minutes as the task instead.
 - **Wed 20** Look up from the page for a moment. Is today balanced, or just busy?
-- **Thu 21** An event (○) coming up? Write it the day before, so it doesn't surprise you.
+- **Thu 21** An event coming up? Write it the day before, so it doesn't surprise you.
 - **Fri 22** Friday. Close one open loop before the weekend: a reply, a file, a call.
 - **Sat 23** “Lost time is never found again.” — Benjamin Franklin. Rest isn't lost time.
 - **Sun 24** Sunday evening. Look at next week's plan for a minute, then close the notebook.
@@ -786,7 +786,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - **Thu 11** “Hold every hour in your grasp.” — Seneca. Then let some of them go gently.
 - **Fri 12** Friday. Let the week end on time tonight.
 - **Sat 13** Saturday. Do something with your hands that isn't writing or typing.
-- **Sun 14** Pi Day. Dry note: tasks, like π, never quite end. Stop at a sensible digit.
+- **Sun 14** Pi Day. Dry note: tasks, like pi, never quite end. Stop at a sensible digit.
 - **Mon 15** Monday. If last week ran long, plan this one shorter.
 - **Tue 16** A note (–) can save a task later. Write down what you learned today.
 - **Wed 17** Middle of March. Which monthly goal has quietly stalled? Give it ten minutes.

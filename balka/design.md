@@ -49,7 +49,7 @@ Bold marks a link.
 
 ## 4. Type
 
-Use Newsreader. There are five styles and no others.
+Use Newsreader. Its two static instances are in `preview/fonts/` under the Open Font License. Regular uses weight 400 at optical size 12, and SemiBold uses weight 600 at optical size 20. They come from the variable font in [Google Fonts](https://github.com/google/fonts/tree/main/ofl/newsreader). There are five styles and no others.
 
 | Style | Font | Size (pt) | Colour | Used for |
 | --- | --- | ---: | --- | --- |
@@ -98,7 +98,7 @@ The notes for every page were reviewed and accepted with Nikita on 2026-11-27.
 
 ## 9. Page layouts on the shared rules
 
-- **Months & Weeks.** It has four columns, each five cells wide. Months are on cell rows 6–8 under **Months**. Weeks start on cell row 11 under **Weeks**. Each week has a grey number and an ink date range.
+- **Months & Weeks.** It has three columns, each seven cells wide: January–April, May–August, and September–December. Months are on cell rows 6–9 under **Months**. Weeks start on cell row 12 under **Weeks**. Each week has a grey number and an ink date range. Four five-cell columns cannot fit the longest ranges, such as **Aug 30 – Sep 5**, in Newsreader.
 - **Days.** It shows six calendars in two columns, starting at columns 2 and 15. Each calendar is nine rows tall: the month, weekday initials, and six week rows. A grey week number to the left of each row opens that week's plan.
 - **Monthly Log.** It has two blocks of ten cells, with days 1–16 on the left and 17–31 on the right. A short month splits at half. Each day has a number cell, a weekday cell, and eight writing cells. A rule ends each week, except at the bottom of a block. **Goals** comes one row below the longer block. Each of the three goals has two rows.
 - **Weekly pages.** The body is open writing space.
