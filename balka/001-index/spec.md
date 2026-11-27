@@ -1,6 +1,6 @@
 # Index design
 
-Layout accepted on 2026-11-27. See the [Index intent](intent.md) and [shared journal design](../design.md).
+Layout accepted on 2026-11-27, with three columns after the switch to Newsreader. See the [Index intent](intent.md) and [shared journal design](../design.md).
 
 ## Months & Weeks
 
