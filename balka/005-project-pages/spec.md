@@ -1,6 +1,6 @@
 # Project page design
 
-Layout accepted on 2026-11-27. See the [Project pages intent](intent.md) and the [shared journal design](../design.md).
+Layout reviewed and accepted with Nikita on 2026-11-27. See the [Project pages intent](intent.md) and the [shared journal design](../design.md).
 
 ## Projects index
 
