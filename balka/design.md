@@ -86,6 +86,8 @@ Use Newsreader. There are five styles and no others.
 
 ## 8. Page notes
 
+The notes for every page were reviewed and accepted with Nikita on 2026-11-27.
+
 - Page notes use the Note style and sit at the bottom. The last line is on cell row 32.
 - Monthly Logs, weekly pages, and project boards have two lines. Daily pages and the Projects index have one. The indexes and notes pages have none.
 - Every page has its own notes. No line repeats anywhere in the year. The notes live in [`preview/notes.py`](../preview/notes.py), and [`preview/page-notes.md`](../preview/page-notes.md) lists them for reading.
