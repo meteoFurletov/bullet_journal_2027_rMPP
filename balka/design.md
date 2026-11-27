@@ -1,33 +1,119 @@
 # Journal design
 
-Draft for review.
+Accepted on 2026-11-27. These rules apply to every page. A page design may add parts, but it may not change a rule. If a page needs a change, change the rule here and check every page again.
 
-## Starting point
+## 1. Canvas and grid
 
-Design the 2027 pages around the accepted intents, Newsreader, and the shared dot grid. Leave space between groups so each is easy to scan and tap. Add rules where they guide writing or help find an entry.
+- The canvas is 1620 × 2160 PDF points, as in 2026.
+- Every page has the same dot grid with 63-point spacing, about 7 mm on Paper Pro. Monthly Logs use it too.
+- The grid is centred on the canvas. The first dot sits 22.5 points from the left edge and 9 points from the top edge. This gives 26 dot columns (0–25) and 35 dot rows (0–34), with equal margins on both sides.
+- Dots are 2.2 points in radius and mid-grey.
+- The space between four dots is a **cell**. Cells are the unit for all layout.
 
-## Base grid
+## 2. Page zones
 
-Use the 2026 PDF canvas of 1620 × 2160 points. Draw the same dot grid first on every page, including indexes, logs, Kanban boards, and notes pages. Start at the top-left corner of the canvas and continue to the page edges. Space dots 63 PDF points center to center in both directions, approximately 7 mm when the page fills the Paper Pro display. Use 120 points of toolbar clearance for page content. [2026 settings](https://github.com/meteoFurletov/bullet_journal_2026_rMPP/blob/main/bujo/config.py)
+| Zone | Where | Purpose |
+| --- | --- | --- |
+| Side margins | Columns 0–2 and 23–25 | 148 points of clearance for the toolbar, on either side |
+| Content | Columns 2 to 23, 21 cells wide | Everything except the dot grid |
+| Top margin | Cell row 0 | Empty |
+| Header | Cell rows 1–3, with a rule on dot row 4 | Title, global links, subtitle |
+| Body | Cell rows 5–30 | Writing space and page content |
+| Guidelines | Cell rows 31–32 | Up to two lines of guidance |
+| Bottom margin | Cell row 33 | Empty |
 
-Place text baselines on horizontal grid rows. Anchor left- and right-aligned text to vertical grid columns. Center labels inside their cells when the layout calls for it, as with Monthly Log numbers. Place writing lines, scales, and navigation on the grid.
+The body starts at cell row 5 on every page. Cell row 4 stays empty, so the header always has one blank row beneath it.
 
-## Type
+## 3. Header
 
-Use Newsreader. Use Semibold for titles and Regular for dates, shortcuts, and guidelines. Start with these sizes and check legibility on each page.
+Every page uses the same header.
 
-| Role | Size in PDF points |
-| --- | ---: |
-| Page title | 96 |
-| Date or subtitle | 64 |
-| Monthly day number | 50 |
-| Shortcut | 38 |
-| Guideline | 32 |
+- **Title.** Left-aligned on column 2 and centred in cell rows 1–2.
+- **Global links.** **Index**, **Days**, and **Projects**, right-aligned to column 23 and placed on the title baseline. One cell separates each link. They appear in this order on every page. The link for the current section is grey and cannot be tapped.
+- **Subtitle.** On cell row 3. It gives context and links within the journal. Separate its parts with a grey middle dot.
+- **Header rule.** On dot row 4 from column 2 to column 23.
 
-## Review order
+| Page | Title | Subtitle |
+| --- | --- | --- |
+| Months & Weeks index | Months & Weeks | 2027 |
+| Days index | Days | January – June · **July – December** |
+| Monthly Log | January | 2027 · Weeks **1 2 3 4 5** |
+| Weekly plan | Week 1 Action Plan | Dec 28 – Jan 3 · **January** · **Reflection** |
+| Weekly reflection | Week 1 Reflection | Dec 28 – Jan 3 · **January** · **Action Plan** |
+| Daily page | January 1st | Friday · **Week 1** · **January**, with scales at the right |
+| Projects index | Projects | 12 boards |
+| Project board | Project 1 | Board · **Notes** |
+| Project notes | Project 1 | Notes · **Board** |
 
-1. Review the [index design](001-index/spec.md) with a full year of entries.
-2. Move through the other blocks in journal order. Use the [Monthly Log design](002-monthly-logs/spec.md) to check room for entries, three goals, and guidelines in a 31-day month. Use the [daily-page design](004-daily-pages/spec.md) to settle the header, shortcuts, scales, and writing space.
-3. Check that links are easy to spot and tap and that guidelines are easy to read on Paper Pro.
+Bold marks a link.
 
-Keep shared design decisions here and link to them from the page designs. Review page-specific choices on the page where they affect writing or navigation.
+## 4. Type
+
+Use Newsreader. There are five styles and no others.
+
+| Style | Font | Size (pt) | Colour | Used for |
+| --- | --- | ---: | --- | --- |
+| Title | Semibold | 84 | Ink | One per page |
+| Heading | Semibold | 46 | Ink | Sections: Months, Weeks, Goals, calendar months, Next, Doing, Done |
+| Label | Regular | 38 | Ink | Links: global links, dates, week ranges, day numbers |
+| Meta | Regular | 38 | Grey | Information: subtitle text, week numbers in the index, goal numbers |
+| Note | Regular | 30 | Grey | Guidelines, weekday initials, calendar week numbers |
+
+- **Ink** is 13% black. **Grey** is 45% black.
+- Text is optically centred in its cell. Its cap height is centred between the cell's two dot rows. A title is centred in a band of two cells.
+- Left-aligned text starts on a dot column. Right-aligned text ends on a dot column. Centred numbers are centred in their cell.
+- Text on the same row shares one baseline.
+
+## 5. Links
+
+- **Regular ink text can be tapped. Grey text cannot.** Headings are never links.
+- A tap area fills the full height of the text's cell and is at least two cells wide, about 14 × 7 mm.
+- Every page can reach the Months & Weeks index, the Days index, and the Projects index in one tap.
+
+## 6. Dates and weeks
+
+- Titles use the full month name: **January 1st** and **January**.
+- Ranges use short month names. Repeat the month only when it changes: **May 10 – 16** and **Dec 28 – Jan 3**.
+- Weekdays appear in full in subtitles, as in **Friday**, and as initials in lists: **M T W T F S S**.
+- Weeks run Monday to Sunday. Week 1 runs Dec 28, 2026 – Jan 3, 2027. This numbering differs from ISO week numbers by one week throughout 2027.
+- In the index, a week belongs to the month of its first day in 2027. A Monthly Log lists every week that includes one of its days.
+
+## 7. Rules and marks
+
+- Every rule is 2 points wide, mid-grey, and drawn on dot rows or dot columns.
+- Use a rule only to separate groups: the header, weeks in a Monthly Log, the Kanban columns, and the writing lines on the Projects index.
+- Circles for scales are 42 points across, about 4.6 mm, and centred in their cells. Their outline is ink and 2.5 points wide.
+
+## 8. Guidelines
+
+- Guidelines use the Note style and sit at the bottom. The last line is on cell row 32.
+- A page has at most two lines. Each line is one short sentence or two.
+- Pages that only show links or are meant for open writing have no guidelines: the indexes, daily pages, and notes pages.
+
+## 9. Page layouts on the shared rules
+
+- **Months & Weeks.** It has four columns, each five cells wide. Months are on cell rows 6–8 under **Months**. Weeks start on cell row 11 under **Weeks**. Each week has a grey number and an ink date range.
+- **Days.** It shows six calendars in two columns, starting at columns 2 and 15. Each calendar is nine rows tall: the month, weekday initials, and six week rows. A grey week number to the left of each row opens that week's plan.
+- **Monthly Log.** It has two blocks of ten cells, with days 1–16 on the left and 17–31 on the right. A short month splits at half. Each day has a number cell, a weekday cell, and eight writing cells. A rule ends each week, except at the bottom of a block. **Goals** comes one row below the longer block. Each of the three goals has two rows.
+- **Weekly pages.** The body is open writing space.
+- **Daily page.** The body is open writing space. Two scales of four circles sit at the right of the subtitle row, with one cell between them.
+- **Projects index.** It has 12 slots, two cells each. A grey-ruled writing line follows each number. The number opens that board.
+- **Project board.** Three columns of seven cells: Next, Doing, and Done. A rule runs under the headings, and vertical rules run to cell row 29.
+
+## 10. Page designs
+
+Each page design follows these rules and adds only what is specific to that page.
+
+- [Index](001-index/spec.md)
+- [Monthly Log](002-monthly-logs/spec.md)
+- [Weekly pages](003-weekly-reflections-and-plans/spec.md)
+- [Daily page](004-daily-pages/spec.md)
+- [Project pages](005-project-pages/spec.md)
+
+## Preview
+
+Run `python3 preview/journal_preview.py preview/bujo-2027-design-preview.pdf` to render one sample of each page with working links. The script uses Newsreader from `preview/fonts/` when that folder has it. Otherwise it uses Crimson Text as a stand-in.
+
+## Review
+
+Load the preview PDF on Paper Pro. Check that the links are easy to tap with a finger and that the 30-point notes are readable. Write a full week of entries in the Monthly Log to test the eight-cell writing rows.
