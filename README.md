@@ -13,3 +13,7 @@ A new journal for reMarkable Paper Pro. The 2026 journal is the reference for th
 Start with the [2026 review](balka/2026-review.md) and work through the [todo list](balka/todo.md) one item at a time.
 
 See [Journal design](balka/design.md) for shared design decisions and the review order.
+
+## Preview
+
+[`preview/bujo-2027-design-preview.pdf`](preview/bujo-2027-design-preview.pdf) shows one linked sample of each page. Rebuild it with `python3 preview/journal_preview.py preview/bujo-2027-design-preview.pdf`, which needs `reportlab`.

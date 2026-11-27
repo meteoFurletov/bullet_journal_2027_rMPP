@@ -1,0 +1,317 @@
+"""2027 bullet journal - unified design system preview (cell-centred version).
+
+Every page is built from the same parts: grid, header, body, guidelines.
+Uses Newsreader from preview/fonts/ (static Regular and SemiBold .ttf files).
+Without them it falls back to Crimson Text, which stands in for layout checks.
+
+Usage: python3 preview/journal_preview.py preview/bujo-2027-design-preview.pdf
+"""
+import datetime as dt
+import glob
+import os
+import sys
+
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
+
+# ---------------------------------------------------------------- system
+W, H = 1620, 2160
+CELL = 63                         # 7 mm
+OX = (W - 25 * CELL) / 2          # grid centred: 22.5
+OY = (H - 34 * CELL) / 2          # 9
+LEFT, RIGHT = 2, 23               # content columns (dot columns)
+BODY_TOP = 5                      # first body cell row
+GUIDE_LAST = 32                   # last guideline cell row (cell 33 = margin)
+
+def find_fonts():
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
+    files = [f for f in glob.glob(os.path.join(here, "*.ttf")) if "Italic" not in f]
+    reg = [f for f in files if "Newsreader" in f and f.endswith("-Regular.ttf")]
+    semi = [f for f in files if "Newsreader" in f and f.endswith("-SemiBold.ttf")]
+    if reg and semi:
+        return sorted(reg)[0], sorted(semi)[0]
+    crimson = "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/"
+    print("Newsreader not found in preview/fonts/, using Crimson Text instead.", file=sys.stderr)
+    return crimson + "CrimsonText-Regular.ttf", crimson + "CrimsonText-SemiBold.ttf"
+
+
+_REG, _SEMI = find_fonts()
+pdfmetrics.registerFont(TTFont("Reg", _REG))
+pdfmetrics.registerFont(TTFont("Semi", _SEMI))
+CAP = 0.62                        # cap height / size (Newsreader ~0.62)
+
+INK = (0.13, 0.13, 0.13)
+GREY = (0.45, 0.45, 0.45)
+DOTC = (0.60, 0.60, 0.60)
+RULE = (0.60, 0.60, 0.60)
+
+STYLE = {                          # font, size, colour
+    "title":   ("Semi", 84, INK),
+    "heading": ("Semi", 46, INK),
+    "label":   ("Reg", 38, INK),
+    "meta":    ("Reg", 38, GREY),
+    "note":    ("Reg", 30, GREY),
+}
+
+WEEK1 = dt.date(2026, 12, 28)
+MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+          "August", "September", "October", "November", "December"]
+RENDERED = set()                   # destinations present in this preview
+
+
+def X(col):
+    return OX + col * CELL
+
+
+def Y(row):
+    """Top-down y of a dot row, converted to PDF space."""
+    return H - (OY + row * CELL)
+
+
+def width(style, s):
+    f, size, _ = STYLE[style]
+    return pdfmetrics.stringWidth(s, f, size)
+
+
+def text(c, style, x, row, s, align="left", rows=1, dest=None):
+    """Place text optically centred in a band of `rows` cells starting at cell `row`."""
+    f, size, col = STYLE[style]
+    c.setFillColorRGB(*col)
+    c.setFont(f, size)
+    base = Y(row) - rows * CELL / 2 - size * CAP / 2
+    w = pdfmetrics.stringWidth(s, f, size)
+    x0 = {"left": x, "right": x - w, "center": x - w / 2}[align]
+    c.drawString(x0, base, s)
+    if dest:
+        tap(c, x0, x0 + w, row, rows, dest)
+    return x0 + w
+
+
+def tap(c, x0, x1, row, rows, dest):
+    """Tap area: full cell height, at least two cells wide."""
+    pad = max(16, (2 * CELL - (x1 - x0)) / 2)
+    if dest in RENDERED:
+        c.linkAbsolute("", dest, (x0 - pad, Y(row + rows), x1 + pad, Y(row)), thickness=0)
+
+
+def rule(c, col0, row0, col1, row1, w=2):
+    c.setStrokeColorRGB(*RULE)
+    c.setLineWidth(w)
+    c.line(X(col0), Y(row0), X(col1), Y(row1))
+
+
+def grid(c):
+    c.setFillColorRGB(*DOTC)
+    for i in range(26):
+        for j in range(35):
+            c.circle(X(i), Y(j), 2.2, stroke=0, fill=1)
+
+
+def header(c, title, sub, current=None, extra=None):
+    """Title band (cells 1-2), global nav on the title baseline, subtitle (cell 3), rule (dot row 4)."""
+    text(c, "title", X(LEFT), 1, title, rows=2)
+    x = X(RIGHT)
+    for name, dest in reversed([("Index", "index"), ("Days", "days1"), ("Projects", "projects")]):
+        cur = name == current
+        f, size, _ = STYLE["label"]
+        c.setFillColorRGB(*(GREY if cur else INK))
+        c.setFont(f, size)
+        base = Y(1) - CELL - STYLE["title"][1] * CAP / 2
+        w = pdfmetrics.stringWidth(name, f, size)
+        c.drawString(x - w, base, name)
+        if not cur:
+            tap(c, x - w, x, 1, 2, dest)
+        x -= w + CELL
+    # subtitle: grey parts are information, ink parts are links
+    x = X(LEFT)
+    for i, (s, dest) in enumerate(sub):
+        if i:
+            x = text(c, "meta", x, 3, "  ·  ")
+        x = text(c, "label" if dest else "meta", x, 3, s, dest=dest)
+    if extra:
+        extra(c, x)
+    rule(c, LEFT, 4, RIGHT, 4)
+
+
+def guidelines(c, lines):
+    for i, s in enumerate(lines):
+        text(c, "note", X(LEFT), GUIDE_LAST - len(lines) + 1 + i, s)
+
+
+def week_no(d):
+    return (d - WEEK1).days // 7 + 1
+
+
+def week_start(n):
+    return WEEK1 + dt.timedelta(days=7 * (n - 1))
+
+
+def rng(s):
+    e = s + dt.timedelta(days=6)
+    if s.month == e.month:
+        return f"{s:%b} {s.day} – {e.day}"
+    return f"{s:%b} {s.day} – {e:%b} {e.day}"
+
+
+def ordinal(d):
+    return f"{d}" + ("th" if 11 <= d % 100 <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(d % 10, "th"))
+
+
+def month_of_week(n):
+    return max(week_start(n), dt.date(2027, 1, 1)).month
+
+
+# ---------------------------------------------------------------- pages
+def page_index(c):
+    c.bookmarkPage("index"); grid(c)
+    header(c, "Months & Weeks", [("2027", None)], current="Index")
+    cols = [LEFT + 5 * k for k in range(4)]
+    text(c, "heading", X(LEFT), BODY_TOP, "Months")
+    for m in range(12):
+        col, r = cols[m // 3], BODY_TOP + 1 + m % 3
+        text(c, "label", X(col), r, MONTHS[m], dest=f"m{m + 1}")
+    text(c, "heading", X(LEFT), BODY_TOP + 5, "Weeks")
+    rows = [BODY_TOP + 6] * 4
+    for n in range(1, 54):
+        q = (month_of_week(n) - 1) // 3
+        r = rows[q]; rows[q] += 1
+        text(c, "meta", X(cols[q]), r, str(n))
+        end = text(c, "label", X(cols[q] + 1), r, rng(week_start(n)))
+        tap(c, X(cols[q]), end, r, 1, f"w{n}p")
+    c.showPage()
+
+
+def page_days(c, half):
+    c.bookmarkPage(f"days{half}"); grid(c)
+    a, b = ("January – June", "days1"), ("July – December", "days2")
+    sub = [(a[0], None), b] if half == 1 else [a, (b[0], None)]
+    header(c, "Days", sub, current="Days")
+    for k in range(6):
+        m = (half - 1) * 6 + k + 1
+        col = LEFT if k < 3 else LEFT + 13
+        r0 = BODY_TOP + (k % 3) * 9
+        text(c, "heading", X(col), r0, MONTHS[m - 1])
+        for i, d in enumerate("MTWTFSS"):
+            text(c, "note", X(col + 1 + i) + CELL / 2, r0 + 1, d, "center")
+        day = dt.date(2027, m, 1)
+        r = r0 + 2
+        while day.month == m:
+            if day.weekday() == 0 or day.day == 1:
+                wn = week_no(day)
+                text(c, "note", X(col) + CELL / 2, r, str(wn), "center", dest=f"w{wn}p")
+            text(c, "label", X(col + 1 + day.weekday()) + CELL / 2, r, str(day.day), "center",
+                 dest="d" + day.isoformat())
+            if day.weekday() == 6:
+                r += 1
+            day += dt.timedelta(days=1)
+    c.showPage()
+
+
+def page_month(c, m):
+    c.bookmarkPage(f"m{m}"); grid(c)
+    weeks = [n for n in range(1, 54)
+             if any((week_start(n) + dt.timedelta(days=k)).month == m and
+                    (week_start(n) + dt.timedelta(days=k)).year == 2027 for k in range(7))]
+    header(c, MONTHS[m - 1], [("2027", None), ("Weeks", None)])
+    x = X(LEFT) + width("meta", "2027  ·  Weeks") + CELL / 2
+    for n in weeks:
+        e = text(c, "label", x, 3, str(n), dest=f"w{n}p")
+        x = e + CELL * 0.75
+    first = dt.date(2027, m, 1)
+    days = (first.replace(month=m % 12 + 1, year=2027 + m // 12) - first).days
+    split = (days + 1) // 2
+    for d in range(1, days + 1):
+        date = dt.date(2027, m, d)
+        block = LEFT if d <= split else LEFT + 11
+        r = BODY_TOP + (d - 1 if d <= split else d - split - 1)
+        text(c, "label", X(block) + CELL / 2, r, str(d), "center", dest="d" + date.isoformat())
+        text(c, "note", X(block + 1) + CELL / 2, r, "MTWTFSS"[date.weekday()], "center")
+        if date.weekday() == 6 and d not in (split, days):
+            rule(c, block, r + 1, block + 10, r + 1)
+    g = BODY_TOP + split + 1
+    text(c, "heading", X(LEFT), g, "Goals")
+    for i in range(3):
+        text(c, "meta", X(LEFT) + CELL / 2, g + 1 + 2 * i, str(i + 1), "center")
+    guidelines(c, ["Log events and deadlines beside their date. Keep each entry short.",
+                   "Write up to three goals for the month. Check them in each weekly reflection."])
+    c.showPage()
+
+
+def page_week(c, n, kind):
+    c.bookmarkPage(f"w{n}{kind}"); grid(c)
+    m = month_of_week(n)
+    other = ("Reflection", f"w{n}r") if kind == "p" else ("Action Plan", f"w{n}p")
+    header(c, f"Week {n} {'Action Plan' if kind == 'p' else 'Reflection'}",
+           [(rng(week_start(n)), None), (MONTHS[m - 1], f"m{m}"), other])
+    guidelines(c, ["Write the work you can do this week. Mark up to three priorities."]
+               if kind == "p" else
+               ["What helped this week? What got in the way?",
+                "Carry the unfinished tasks still worth doing into next week's plan."])
+    c.showPage()
+
+
+def page_day(c, date):
+    c.bookmarkPage("d" + date.isoformat()); grid(c)
+    wn, m = week_no(date), date.month
+    header(c, f"{MONTHS[m - 1]} {ordinal(date.day)}",
+           [(f"{date:%A}", None), (f"Week {wn}", f"w{wn}p"), (MONTHS[m - 1], f"m{m}")])
+    c.setStrokeColorRGB(*INK); c.setLineWidth(2.5)
+    for start in (RIGHT - 9, RIGHT - 4):
+        for k in range(4):
+            c.circle(X(start + k) + CELL / 2, Y(3) - CELL / 2, CELL * 0.33, stroke=1, fill=0)
+    c.showPage()
+
+
+def page_projects(c, n):
+    c.bookmarkPage("projects"); grid(c)
+    header(c, "Projects", [(f"{n} boards", None)], current="Projects")
+    for i in range(n):
+        r = BODY_TOP + 2 * i
+        text(c, "label", X(LEFT) + CELL / 2, r + 1, str(i + 1), "center", dest=f"p{i + 1}b")
+        rule(c, LEFT + 1, r + 2, RIGHT, r + 2)
+    guidelines(c, ["Write a project name on a line. Tap its number to open the board."])
+    c.showPage()
+
+
+def page_board(c, p):
+    c.bookmarkPage(f"p{p}b"); grid(c)
+    header(c, f"Project {p}", [("Board", None), ("Notes", f"p{p}n")])
+    for k, name in enumerate(["Next", "Doing", "Done"]):
+        text(c, "heading", X(LEFT + 7 * k) + 7 * CELL / 2, BODY_TOP, name, "center")
+    rule(c, LEFT, BODY_TOP + 1, RIGHT, BODY_TOP + 1)
+    for k in (1, 2):
+        rule(c, LEFT + 7 * k, BODY_TOP, LEFT + 7 * k, GUIDE_LAST - 2)
+    guidelines(c, ["Write each task in Next. Move it with the lasso tool as work progresses.",
+                   "Keep three tasks or fewer in Doing."])
+    c.showPage()
+
+
+def page_notes(c, p):
+    c.bookmarkPage(f"p{p}n"); grid(c)
+    header(c, f"Project {p}", [("Notes", None), ("Board", f"p{p}b")])
+    c.showPage()
+
+
+def main(out):
+    RENDERED.update(["index", "days1", "m1", "w1p", "w1r", "d2027-01-01", "d2027-09-30",
+                     "projects", "p1b", "p1n", "m9", "w40p"])
+    c = canvas.Canvas(out, pagesize=(W, H))
+    c.setTitle("2027 bullet journal - design system preview")
+    page_index(c)
+    page_days(c, 1)
+    page_month(c, 1)
+    page_week(c, 1, "p")
+    page_week(c, 1, "r")
+    page_day(c, dt.date(2027, 1, 1))
+    page_day(c, dt.date(2027, 9, 30))
+    page_projects(c, 12)
+    page_board(c, 1)
+    page_notes(c, 1)
+    page_month(c, 9)
+    page_week(c, 40, "p")
+    c.save()
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
