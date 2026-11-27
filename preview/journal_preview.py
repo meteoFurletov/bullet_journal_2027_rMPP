@@ -274,28 +274,34 @@ def page_projects(c, n):
     c.showPage()
 
 
+NOTES_PAGES = 3
+BOARD = [("Backlog", 6), ("Next", 5), ("Doing", 5), ("Done", 5)]   # name, width in cells
+
+
 def page_board(c, p):
     c.bookmarkPage(f"p{p}b"); grid(c)
-    header(c, f"Project {p}", [("Board", None), ("Notes", f"p{p}n")])
-    for k, name in enumerate(["Next", "Doing", "Done"]):
-        text(c, "heading", X(LEFT + 7 * k) + 7 * CELL / 2, BODY_TOP, name, "center")
+    header(c, f"Project {p}", [("Board", None), ("Notes", f"p{p}n1")])
+    col = LEFT
+    for k, (name, w) in enumerate(BOARD):
+        text(c, "heading", X(col) + w * CELL / 2, BODY_TOP, name, "center")
+        if k:
+            rule(c, col, BODY_TOP, col, GUIDE_LAST - 2)
+        col += w
     rule(c, LEFT, BODY_TOP + 1, RIGHT, BODY_TOP + 1)
-    for k in (1, 2):
-        rule(c, LEFT + 7 * k, BODY_TOP, LEFT + 7 * k, GUIDE_LAST - 2)
-    guidelines(c, ["Write each task in Next. Move it with the lasso tool as work progresses.",
-                   "Keep three tasks or fewer in Doing."])
+    guidelines(c, ["Collect tasks in Backlog. Pull the ones to do soon into Next.",
+                   "Move tasks right with the lasso tool. Keep three tasks or fewer in Doing."])
     c.showPage()
 
 
-def page_notes(c, p):
-    c.bookmarkPage(f"p{p}n"); grid(c)
-    header(c, f"Project {p}", [("Notes", None), ("Board", f"p{p}b")])
+def page_notes(c, p, i):
+    c.bookmarkPage(f"p{p}n{i}"); grid(c)
+    header(c, f"Project {p}", [(f"Notes {i} of {NOTES_PAGES}", None), ("Board", f"p{p}b")])
     c.showPage()
 
 
 def main(out):
     RENDERED.update(["index", "days1", "m1", "w1p", "w1r", "d2027-01-01", "d2027-09-30",
-                     "projects", "p1b", "p1n", "m9", "w40p"])
+                     "projects", "p1b", "p1n1", "p1n2", "p1n3", "m9", "w40p"])
     c = canvas.Canvas(out, pagesize=(W, H))
     c.setTitle("2027 bullet journal - design system preview")
     page_index(c)
@@ -307,7 +313,8 @@ def main(out):
     page_day(c, dt.date(2027, 9, 30))
     page_projects(c, 12)
     page_board(c, 1)
-    page_notes(c, 1)
+    for i in range(1, NOTES_PAGES + 1):
+        page_notes(c, 1, i)
     page_month(c, 9)
     page_week(c, 40, "p")
     c.save()

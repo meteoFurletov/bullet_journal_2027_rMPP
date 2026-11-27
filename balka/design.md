@@ -43,7 +43,7 @@ Every page uses the same header.
 | Daily page | January 1st | Friday · **Week 1** · **January**, with scales at the right |
 | Projects index | Projects | 12 boards |
 | Project board | Project 1 | Board · **Notes** |
-| Project notes | Project 1 | Notes · **Board** |
+| Project notes | Project 1 | Notes 1 of 3 · **Board** |
 
 Bold marks a link.
 
@@ -54,7 +54,7 @@ Use Newsreader. There are five styles and no others.
 | Style | Font | Size (pt) | Colour | Used for |
 | --- | --- | ---: | --- | --- |
 | Title | Semibold | 84 | Ink | One per page |
-| Heading | Semibold | 46 | Ink | Sections: Months, Weeks, Goals, calendar months, Next, Doing, Done |
+| Heading | Semibold | 46 | Ink | Sections: Months, Weeks, Goals, calendar months, and Backlog, Next, Doing, and Done |
 | Label | Regular | 38 | Ink | Links: global links, dates, week ranges, day numbers |
 | Meta | Regular | 38 | Grey | Information: subtitle text, week numbers in the index, goal numbers |
 | Note | Regular | 30 | Grey | Guidelines, weekday initials, calendar week numbers |
@@ -98,7 +98,7 @@ Use Newsreader. There are five styles and no others.
 - **Weekly pages.** The body is open writing space.
 - **Daily page.** The body is open writing space. Two scales of four circles sit at the right of the subtitle row, with one cell between them.
 - **Projects index.** It has 12 slots, two cells each. A grey-ruled writing line follows each number. The number opens that board.
-- **Project board.** Three columns of seven cells: Next, Doing, and Done. A rule runs under the headings, and vertical rules run to cell row 29.
+- **Project board.** It is a Kanban board with four columns. Backlog is six cells wide, and Next, Doing, and Done are five cells each. A rule runs under the headings, and vertical rules run to cell row 29. Three notes pages follow each board.
 
 ## 10. Page designs
 

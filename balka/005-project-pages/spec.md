@@ -8,12 +8,14 @@ The title is **Projects**, and the subtitle is **12 boards**. The Projects link 
 
 ## Board
 
-The title is **Project X**. The subtitle shows **Board** in grey and links to **Notes**. The body has three columns of seven cells: **Next**, **Doing**, and **Done**. A rule runs under the headings, and vertical rules separate the columns. Guidelines at the bottom explain how to move tasks with the lasso tool and suggest keeping three tasks or fewer in Doing.
+The title is **Project X**. I write the project name myself. The subtitle shows **Board** in grey and links to the first notes page. The body is a Kanban board with four columns: **Backlog** is six cells wide, and **Next**, **Doing**, and **Done** are five cells each. A rule runs under the headings, and vertical rules separate the columns. Guidelines at the bottom explain the flow. Tasks wait in Backlog, move to Next when they are due soon, and move right with the lasso tool. Doing holds three tasks or fewer.
 
 ## Notes
 
-The notes page follows its board. The title is **Project X**. The subtitle shows **Notes** in grey and links to **Board**. The body is open dot grid.
+Three notes pages follow each board. Each page is titled **Project X**. Its subtitle shows **Notes 1 of 3**, **Notes 2 of 3**, or **Notes 3 of 3** in grey and links back to **Board**. The body is open dot grid. I can add more pages in reMarkable.
+
+Each project uses four pages, so 12 projects use 48 pages.
 
 ## Review
 
-Check that 12 slots are enough for a year. Check that a board column has room for short task entries.
+Check that 12 slots are enough for a year. Check that a five-cell column has room for short task entries.
