@@ -102,11 +102,22 @@ def rule(c, col0, row0, col1, row1, w=2):
     c.line(X(col0), Y(row0), X(col1), Y(row1))
 
 
+_GRID_DEFINED = set()
+
+
 def grid(c):
-    c.setFillColorRGB(*DOTC)
-    for i in range(26):
-        for j in range(35):
-            c.circle(X(i), Y(j), 2.2, stroke=0, fill=1)
+    """The dot grid, drawn once per document as a reusable form and placed on each page."""
+    if id(c) not in _GRID_DEFINED:
+        c.beginForm("dotgrid")
+        c.setFillColorRGB(*DOTC)
+        p = c.beginPath()
+        for i in range(26):
+            for j in range(35):
+                p.circle(X(i), Y(j), 2.2)
+        c.drawPath(p, stroke=0, fill=1)
+        c.endForm()
+        _GRID_DEFINED.add(id(c))
+    c.doForm("dotgrid")
 
 
 def header(c, title, sub, current=None, extra=None):
@@ -159,8 +170,14 @@ def guidelines(c, lines):
         text(c, "note", X(LEFT), GUIDE_LAST - len(lines) + 1 + i, s)
 
 
-def week_no(d):
+def week_seq(d):
+    """Internal week sequence: 1 = Dec 28 - Jan 3, 53 = Dec 27 - Jan 2."""
     return (d - WEEK1).days // 7 + 1
+
+
+def wlabel(n):
+    """The ISO week number shown on the page, matching phone and work calendars."""
+    return week_start(n).isocalendar()[1]
 
 
 def week_start(n):
@@ -185,7 +202,7 @@ def month_of_week(n):
 # ---------------------------------------------------------------- pages
 def page_index(c):
     c.bookmarkPage("index"); grid(c)
-    header(c, "Months & Weeks", [("2027", None)], current="Index")
+    header(c, "Months & Weeks", [("2027", None), ("Future Log", "fl1")], current="Index")
     cols = [LEFT + 7 * k for k in range(3)]       # Jan-Apr, May-Aug, Sep-Dec
     text(c, "heading", X(LEFT), BODY_TOP, "Months")
     for m in range(12):
@@ -196,7 +213,7 @@ def page_index(c):
     for n in range(1, 54):
         q = (month_of_week(n) - 1) // 4
         r = rows[q]; rows[q] += 1
-        text(c, "meta", X(cols[q]), r, str(n))
+        text(c, "meta", X(cols[q]), r, str(wlabel(n)))
         end = text(c, "label", X(cols[q] + 1), r, rng(week_start(n)))
         tap(c, X(cols[q]), end, r, 1, f"w{n}p")
     c.showPage()
@@ -218,13 +235,33 @@ def page_days(c, half):
         r = r0 + 2
         while day.month == m:
             if day.weekday() == 0 or day.day == 1:
-                wn = week_no(day)
-                text(c, "note", X(col) + CELL / 2, r, str(wn), "center", dest=f"w{wn}p")
+                wn = week_seq(day)
+                text(c, "note", X(col) + CELL / 2, r, str(wlabel(wn)), "center", dest=f"w{wn}p")
             text(c, "label", X(col + 1 + day.weekday()) + CELL / 2, r, str(day.day), "center",
                  dest="d" + day.isoformat())
             if day.weekday() == 6:
                 r += 1
             day += dt.timedelta(days=1)
+    c.showPage()
+
+
+FUTURE_PARTS = [("January – June", "fl1"), ("July – December", "fl2"), ("2028 and later", "fl3")]
+
+
+def page_future(c, part):
+    """Future Log: a place for plans that belong to a later month or a later year."""
+    c.bookmarkPage(f"fl{part}"); grid(c)
+    sub = [(name, None if k + 1 == part else dest) for k, (name, dest) in enumerate(FUTURE_PARTS)]
+    header(c, "Future Log", sub)
+    if part < 3:
+        for k in range(6):
+            m = (part - 1) * 6 + k + 1
+            col = LEFT if k < 3 else LEFT + 11
+            text(c, "heading", X(col), BODY_TOP + (k % 3) * 9, MONTHS[m - 1])
+    else:
+        text(c, "heading", X(LEFT), BODY_TOP, "2028")
+        text(c, "heading", X(LEFT), BODY_TOP + 13, "Someday")
+    guidelines(c, note(("future", part), []))
     c.showPage()
 
 
@@ -236,8 +273,10 @@ def page_month(c, m):
     header(c, MONTHS[m - 1], [("2027", None), ("Weeks", None)])
     x = X(LEFT) + width("meta", "2027  ·  Weeks") + CELL / 2
     for n in weeks:
-        e = text(c, "label", x, 3, str(n), dest=f"w{n}p")
+        e = text(c, "label", x, 3, str(wlabel(n)), dest=f"w{n}p")
         x = e + CELL * 0.75
+    x = text(c, "meta", x - CELL * 0.75, 3, "  ·  ")
+    text(c, "label", x, 3, "Future Log", dest="fl1" if m <= 6 else "fl2")
     first = dt.date(2027, m, 1)
     days = (first.replace(month=m % 12 + 1, year=2027 + m // 12) - first).days
     split = (days + 1) // 2
@@ -262,7 +301,7 @@ def page_week(c, n, kind):
     c.bookmarkPage(f"w{n}{kind}"); grid(c)
     m = month_of_week(n)
     other = ("Reflection", f"w{n}r") if kind == "p" else ("Action Plan", f"w{n}p")
-    header(c, f"Week {n} {'Action Plan' if kind == 'p' else 'Reflection'}",
+    header(c, f"Week {wlabel(n)} {'Action Plan' if kind == 'p' else 'Reflection'}",
            [(rng(week_start(n)), None), (MONTHS[m - 1], f"m{m}"), other])
     guidelines(c, note(("plan" if kind == "p" else "refl", n),
                        ["Write the work you can do this week. Mark up to three priorities."]
@@ -274,9 +313,9 @@ def page_week(c, n, kind):
 
 def page_day(c, date):
     c.bookmarkPage("d" + date.isoformat()); grid(c)
-    wn, m = week_no(date), date.month
+    wn, m = week_seq(date), date.month
     header(c, f"{MONTHS[m - 1]} {ordinal(date.day)}",
-           [(f"{date:%A}", None), (f"Week {wn}", f"w{wn}p"), (MONTHS[m - 1], f"m{m}")])
+           [(f"{date:%A}", None), (f"Week {wlabel(wn)}", f"w{wn}p"), (MONTHS[m - 1], f"m{m}")])
     c.setStrokeColorRGB(*INK); c.setLineWidth(2.5)
     for start in (RIGHT - 9, RIGHT - 4):
         for k in range(4):
@@ -322,23 +361,32 @@ def page_notes(c, p, i):
 
 
 def main(out):
-    RENDERED.update(["index", "days1", "m1", "w1p", "w1r", "d2027-01-01", "d2027-09-30",
-                     "projects", "p1b", "p1n1", "p1n2", "p1n3", "m9", "w40p"])
+    """The whole 2027 journal, every page linked."""
+    seqs = range(1, 54)
+    days = [dt.date(2027, 1, 1) + dt.timedelta(days=i) for i in range(365)]
+    RENDERED.update(["index", "days1", "days2", "fl1", "fl2", "fl3", "projects"])
+    RENDERED.update(f"m{m}" for m in range(1, 13))
+    RENDERED.update(f"w{n}{k}" for n in seqs for k in "pr")
+    RENDERED.update("d" + d.isoformat() for d in days)
+    RENDERED.update(f"p{p}b" for p in range(1, 13))
+    RENDERED.update(f"p{p}n{i}" for p in range(1, 13) for i in range(1, NOTES_PAGES + 1))
     c = canvas.Canvas(out, pagesize=(W, H))
-    c.setTitle("2027 bullet journal - design system preview")
+    c.setTitle("2027 bullet journal")
     page_index(c)
-    page_days(c, 1)
-    page_month(c, 1)
-    page_week(c, 1, "p")
-    page_week(c, 1, "r")
-    page_day(c, dt.date(2027, 1, 1))
-    page_day(c, dt.date(2027, 9, 30))
+    page_days(c, 1); page_days(c, 2)
+    for part in (1, 2, 3):
+        page_future(c, part)
+    for m in range(1, 13):
+        page_month(c, m)
+    for n in seqs:
+        page_week(c, n, "p"); page_week(c, n, "r")
+    for d in days:
+        page_day(c, d)
     page_projects(c, 12)
-    page_board(c, 1)
-    for i in range(1, NOTES_PAGES + 1):
-        page_notes(c, 1, i)
-    page_month(c, 9)
-    page_week(c, 40, "p")
+    for p in range(1, 13):
+        page_board(c, p)
+        for i in range(1, NOTES_PAGES + 1):
+            page_notes(c, p, i)
     c.save()
 
 

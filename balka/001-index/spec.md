@@ -4,9 +4,9 @@ Layout accepted on 2026-11-27, with three columns after the switch to Newsreader
 
 ## Months & Weeks
 
-The journal opens on this page. Its title is **Months & Weeks**, and its subtitle is **2027**. The Index link in the header is grey.
+The journal opens on this page. Its title is **Months & Weeks**. Its subtitle shows **2027** and a link to the **Future Log**. The Index link in the header is grey.
 
-The body has a **Months** section and a **Weeks** section, one empty row apart. Both use three columns of seven cells, starting at columns 2, 9, and 16. Each column lists four months in the top section and their weeks below. A week belongs to the column for its first day in 2027. Each week shows a grey number and an ink date range, such as **1 Dec 28 – Jan 3**. A month opens its Monthly Log, and a week opens its Weekly Action Plan.
+The body has a **Months** section and a **Weeks** section, one empty row apart. Both use three columns of seven cells, starting at columns 2, 9, and 16. Each column lists four months in the top section and their weeks below. A week belongs to the column for its first day in 2027. Each week shows its ISO number in grey and an ink date range, such as **53 Dec 28 – Jan 3**. A month opens its Monthly Log, and a week opens its Weekly Action Plan.
 
 ## Days
 

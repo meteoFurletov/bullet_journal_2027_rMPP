@@ -4,6 +4,23 @@ The lines at the bottom of each page. The source is [`notes.py`](notes.py).
 
 Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching. The theme is balance. August and September keep a steady pace. October and November are the most encouraging. March 27 and December 25 are marked.
 
+## Future Log
+
+### January – June
+
+- Plans for a later month go under that month. When the month begins, copy them into its log.
+- The future is allowed to change. Writing it down just makes it lighter to carry.
+
+### July – December
+
+- Birthdays, trips, deadlines: give each one a line here and stop holding it in your head.
+- At the start of each month, read this page first. Then plan with the whole picture.
+
+### 2028 and later
+
+- Things for 2028 and beyond, and ideas with no date yet. Someday is a real place.
+- Next December, read this page first and carry what still matters into the new journal.
+
 ## Months
 
 ### January
@@ -68,7 +85,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 
 ## Weeks
 
-### Week 1 · Dec 28 – Jan 3
+### Week 53 · Dec 28 – Jan 3
 
 **Action Plan**
 
@@ -80,7 +97,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What helped this week? What got in the way? Name one small thing worth repeating.
 - Migrate kindly: carry forward what still matters, cross out the rest. Crossing out is a decision.
 
-### Week 2 · Jan 4 – Jan 10
+### Week 1 · Jan 4 – Jan 10
 
 **Action Plan**
 
@@ -92,7 +109,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What surprised you this week? Which priority actually moved?
 - Unfinished isn't failed. Move what matters; cross out the rest with a clear conscience.
 
-### Week 3 · Jan 11 – Jan 17
+### Week 2 · Jan 11 – Jan 17
 
 **Action Plan**
 
@@ -104,7 +121,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Where did your time actually go? Compare it to the plan without judging either.
 - “Little strokes fell great oaks.” — Benjamin Franklin
 
-### Week 4 · Jan 18 – Jan 24
+### Week 3 · Jan 18 – Jan 24
 
 **Action Plan**
 
@@ -116,7 +133,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What gave you energy? What took more than it gave?
 - Carry forward with care. If a task keeps travelling, it may need a smaller first step.
 
-### Week 5 · Jan 25 – Jan 31
+### Week 4 · Jan 25 – Jan 31
 
 **Action Plan**
 
@@ -128,7 +145,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Look back at January's goals. Which one did you actually live?
 - Write one sentence you'd want to read next January.
 
-### Week 6 · Feb 1 – Feb 7
+### Week 5 · Feb 1 – Feb 7
 
 **Action Plan**
 
@@ -140,7 +157,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What went better than you expected? Why?
 - Migrate the rest. A short list next week is a gift to yourself.
 
-### Week 7 · Feb 8 – Feb 14
+### Week 6 · Feb 8 – Feb 14
 
 **Action Plan**
 
@@ -152,7 +169,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did you finish? Write it down; finished things are easy to forget.
 - “Well done is better than well said.” — Benjamin Franklin
 
-### Week 8 · Feb 15 – Feb 21
+### Week 7 · Feb 15 – Feb 21
 
 **Action Plan**
 
@@ -164,7 +181,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Which task took longer than planned? What would make it shorter next time?
 - Carry forward three tasks at most. The rest can wait or go.
 
-### Week 9 · Feb 22 – Feb 28
+### Week 8 · Feb 22 – Feb 28
 
 **Action Plan**
 
@@ -176,7 +193,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - How did February feel, in one word?
 - What will you take into March, and what will you leave in February?
 
-### Week 10 · Mar 1 – Mar 7
+### Week 9 · Mar 1 – Mar 7
 
 **Action Plan**
 
@@ -188,7 +205,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What helped you focus? What scattered you?
 - “Everywhere means nowhere.” — Seneca. Pick fewer things next week.
 
-### Week 11 · Mar 8 – Mar 14
+### Week 10 · Mar 8 – Mar 14
 
 **Action Plan**
 
@@ -200,7 +217,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Did your three stars get done? If not, were they the right three?
 - Be fair to yourself: count what you did, not only what you didn't.
 
-### Week 12 · Mar 15 – Mar 21
+### Week 11 · Mar 15 – Mar 21
 
 **Action Plan**
 
@@ -212,7 +229,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Where was this week out of balance? What small change would help?
 - Carry forward what matters. Spring is a good time to let old tasks go.
 
-### Week 13 · Mar 22 – Mar 28
+### Week 12 · Mar 22 – Mar 28
 
 **Action Plan**
 
@@ -224,7 +241,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What mattered most this week? Was it on the list?
 - Some days are for remembering, not for doing. That's balance too.
 
-### Week 14 · Mar 29 – Apr 4
+### Week 13 · Mar 29 – Apr 4
 
 **Action Plan**
 
@@ -236,7 +253,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - First quarter done. What worked well enough to keep for the next one?
 - Migrate thoughtfully: a new quarter is permission to drop what no longer fits.
 
-### Week 15 · Apr 5 – Apr 11
+### Week 14 · Apr 5 – Apr 11
 
 **Action Plan**
 
@@ -248,7 +265,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did your experiment teach you?
 - One hundred days in. You've shown up more often than you think.
 
-### Week 16 · Apr 12 – Apr 18
+### Week 15 · Apr 12 – Apr 18
 
 **Action Plan**
 
@@ -260,7 +277,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What drained you this week? Can any of it be done differently, or not at all?
 - Carry forward only what you'd choose again today.
 
-### Week 17 · Apr 19 – Apr 25
+### Week 16 · Apr 19 – Apr 25
 
 **Action Plan**
 
@@ -272,7 +289,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Which yes this week do you regret? Which no felt good?
 - “Nothing in excess.” — inscribed at the Temple of Apollo at Delphi
 
-### Week 18 · Apr 26 – May 2
+### Week 17 · Apr 26 – May 2
 
 **Action Plan**
 
@@ -284,7 +301,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - How did April end? Write the honest version.
 - Move the unfinished on, or let it go. May deserves a clean start.
 
-### Week 19 · May 3 – May 9
+### Week 18 · May 3 – May 9
 
 **Action Plan**
 
@@ -296,7 +313,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What felt light this week? What felt heavy?
 - Balance isn't 50/50 every day. It's the week that has to add up.
 
-### Week 20 · May 10 – May 16
+### Week 19 · May 10 – May 16
 
 **Action Plan**
 
@@ -308,7 +325,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did you learn about how you work best?
 - “Slow and steady wins the race.” — Aesop. Carry forward at your own pace.
 
-### Week 21 · May 17 – May 23
+### Week 20 · May 17 – May 23
 
 **Action Plan**
 
@@ -320,7 +337,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Which project moved this week? Which one stood still?
 - Stillness is fine if you chose it. Drift is the thing to notice.
 
-### Week 22 · May 24 – May 30
+### Week 21 · May 24 – May 30
 
 **Action Plan**
 
@@ -332,7 +349,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - How was May? Write one thing you want more of in June.
 - Migrate lightly. Summer is coming; pack a small bag.
 
-### Week 23 · May 31 – Jun 6
+### Week 22 · May 31 – Jun 6
 
 **Action Plan**
 
@@ -344,7 +361,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did you do this week that you'd happily do again?
 - Carry forward the unfinished, but only the parts that still spark something.
 
-### Week 24 · Jun 7 – Jun 13
+### Week 23 · Jun 7 – Jun 13
 
 **Action Plan**
 
@@ -356,7 +373,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Where did you find balance this week, even briefly?
 - “Carpe diem.” — Horace. Seize the day, not the whole year.
 
-### Week 25 · Jun 14 – Jun 20
+### Week 24 · Jun 14 – Jun 20
 
 **Action Plan**
 
@@ -368,7 +385,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What went smoothly? Say thanks to whoever helped, including you.
 - Move the rest to next week, or into a project's Backlog.
 
-### Week 26 · Jun 21 – Jun 27
+### Week 25 · Jun 21 – Jun 27
 
 **Action Plan**
 
@@ -380,7 +397,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Halfway through. What are you glad you started this year?
 - And what are you ready to stop? Cross it out here; it's allowed.
 
-### Week 27 · Jun 28 – Jul 4
+### Week 26 · Jun 28 – Jul 4
 
 **Action Plan**
 
@@ -392,7 +409,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - First half done. Write one sentence about who you were in it.
 - Migrate only what you'd start again today. The second half begins clean.
 
-### Week 28 · Jul 5 – Jul 11
+### Week 27 · Jul 5 – Jul 11
 
 **Action Plan**
 
@@ -404,7 +421,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did summer give you this week?
 - Carry forward gently. Nothing urgent grows in July.
 
-### Week 29 · Jul 12 – Jul 18
+### Week 28 · Jul 12 – Jul 18
 
 **Action Plan**
 
@@ -416,7 +433,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Which priority mattered less than you thought? Good to know.
 - Balance means some weeks are mostly rest. This can be one of them.
 
-### Week 30 · Jul 19 – Jul 25
+### Week 29 · Jul 19 – Jul 25
 
 **Action Plan**
 
@@ -428,7 +445,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What restored you this week?
 - Write it down. In November you'll want to remember what works.
 
-### Week 31 · Jul 26 – Aug 1
+### Week 30 · Jul 26 – Aug 1
 
 **Action Plan**
 
@@ -440,7 +457,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - How was July? One word is enough.
 - Migrate with summer kindness: if it can wait, let it wait.
 
-### Week 32 · Aug 2 – Aug 8
+### Week 31 · Aug 2 – Aug 8
 
 **Action Plan**
 
@@ -452,7 +469,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Did you keep a normal pace? If not, what pulled you faster?
 - “Festina lente”: make haste slowly. It was Augustus's motto; let it be next week's.
 
-### Week 33 · Aug 9 – Aug 15
+### Week 32 · Aug 9 – Aug 15
 
 **Action Plan**
 
@@ -464,7 +481,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did you postpone? Was it the right call?
 - Carry forward only what's ready. The rest can stay in the Backlog.
 
-### Week 34 · Aug 16 – Aug 22
+### Week 33 · Aug 16 – Aug 22
 
 **Action Plan**
 
@@ -476,7 +493,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Where did you feel rushed? Was the rush real, or borrowed from others?
 - Next week, plan one thing less than you think you can do.
 
-### Week 35 · Aug 23 – Aug 29
+### Week 34 · Aug 23 – Aug 29
 
 **Action Plan**
 
@@ -488,7 +505,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What are you taking from summer into autumn?
 - Migrate calmly. September is a month, not an emergency.
 
-### Week 36 · Aug 30 – Sep 5
+### Week 35 · Aug 30 – Sep 5
 
 **Action Plan**
 
@@ -500,7 +517,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - How did the new month start? Faster than you wanted?
 - “Without haste, but without rest.” — Goethe. That's the September pace.
 
-### Week 37 · Sep 6 – Sep 12
+### Week 36 · Sep 6 – Sep 12
 
 **Action Plan**
 
@@ -512,7 +529,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did you say yes to that you'd like to undo? You still can.
 - Carry forward with a lighter hand. Not every task is coming with you.
 
-### Week 38 · Sep 13 – Sep 19
+### Week 37 · Sep 13 – Sep 19
 
 **Action Plan**
 
@@ -524,7 +541,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Which task this week was really three tasks? Split it in the next plan.
 - You're keeping a steady pace. That is the achievement.
 
-### Week 39 · Sep 20 – Sep 26
+### Week 38 · Sep 20 – Sep 26
 
 **Action Plan**
 
@@ -536,7 +553,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did balance look like this week?
 - “To every thing there is a season.” — Ecclesiastes 3:1 (King James Version)
 
-### Week 40 · Sep 27 – Oct 3
+### Week 39 · Sep 27 – Oct 3
 
 **Action Plan**
 
@@ -548,7 +565,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Third quarter done. What are you proud of from it?
 - Migrate lightly into October. Heavy bags make autumn harder.
 
-### Week 41 · Oct 4 – Oct 10
+### Week 40 · Oct 4 – Oct 10
 
 **Action Plan**
 
@@ -560,7 +577,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What helped you get through this week, even a little?
 - You're doing better than it feels. Things are fine.
 
-### Week 42 · Oct 11 – Oct 17
+### Week 41 · Oct 11 – Oct 17
 
 **Action Plan**
 
@@ -572,7 +589,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What drained you? What refilled you? Keep more of the second.
 - Carry forward only what you can hold. The rest can rest.
 
-### Week 43 · Oct 18 – Oct 24
+### Week 42 · Oct 18 – Oct 24
 
 **Action Plan**
 
@@ -584,7 +601,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Name one good moment from this week, however small.
 - “Perfer et obdura.” — Ovid. Be patient and endure; this season passes.
 
-### Week 44 · Oct 25 – Oct 31
+### Week 43 · Oct 25 – Oct 31
 
 **Action Plan**
 
@@ -596,7 +613,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - October is almost over. You got through it. Write that down.
 - Migrate gently. Next week you start a new month with nothing to prove.
 
-### Week 45 · Nov 1 – Nov 7
+### Week 44 · Nov 1 – Nov 7
 
 **Action Plan**
 
@@ -608,7 +625,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What gave you energy, even a little? What drained it? Both answers are useful.
 - Slow week? That's November, not you. “Finish each day and be done with it.” — Emerson
 
-### Week 46 · Nov 8 – Nov 14
+### Week 45 · Nov 8 – Nov 14
 
 **Action Plan**
 
@@ -620,7 +637,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did you do for yourself this week? If nothing, put it first next week.
 - “Look within. Within is the fountain of good.” — Marcus Aurelius
 
-### Week 47 · Nov 15 – Nov 21
+### Week 46 · Nov 15 – Nov 21
 
 **Action Plan**
 
@@ -632,7 +649,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What went okay this week? Okay is a perfectly good result.
 - Carry forward what matters. Tired weeks are still weeks you showed up for.
 
-### Week 48 · Nov 22 – Nov 28
+### Week 47 · Nov 22 – Nov 28
 
 **Action Plan**
 
@@ -644,7 +661,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Which small pleasure worked best? Keep it for December.
 - You're nearly through November. That's no small thing.
 
-### Week 49 · Nov 29 – Dec 5
+### Week 48 · Nov 29 – Dec 5
 
 **Action Plan**
 
@@ -656,7 +673,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - You made it through October and November. Write down how.
 - Migrate into December gently. The hard months are behind you.
 
-### Week 50 · Dec 6 – Dec 12
+### Week 49 · Dec 6 – Dec 12
 
 **Action Plan**
 
@@ -668,7 +685,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What did you enjoy this week? Busy weeks still have good moments.
 - Carry forward only what must happen this year; the rest can wait for January.
 
-### Week 51 · Dec 13 – Dec 19
+### Week 50 · Dec 13 – Dec 19
 
 **Action Plan**
 
@@ -680,7 +697,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - What are you ready to finish this year, and what can roll into the next?
 - “Simplify, simplify.” — Thoreau. Next week deserves a short list.
 
-### Week 52 · Dec 20 – Dec 26
+### Week 51 · Dec 20 – Dec 26
 
 **Action Plan**
 
@@ -692,7 +709,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 - Happy birthday week. What are you grateful for this year?
 - Carry forward only what you want to take into a new year of your life.
 
-### Week 53 · Dec 27 – Jan 2
+### Week 52 · Dec 27 – Jan 2
 
 **Action Plan**
 
@@ -710,7 +727,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 
 - **Fri 1** A clean notebook. Write one line about how you want this year to feel.
 - **Sat 2** Rapid log: • for a task, a circle for an event, – for a note. Short lines, fast pen.
-- **Sun 3** Sunday. Tonight the Week 1 reflection is waiting. Ten quiet minutes is plenty.
+- **Sun 3** Sunday. Tonight the first reflection of the year is waiting. Ten quiet minutes is plenty.
 - **Mon 4** Monday. Look at this week's three stars before the inbox gets a vote.
 - **Tue 5** Write tasks as verbs. “Dentist” is a worry; “call the dentist” is a task.
 - **Wed 6** Midweek check: one thing done, one thing waiting, one thing let go. Balanced.

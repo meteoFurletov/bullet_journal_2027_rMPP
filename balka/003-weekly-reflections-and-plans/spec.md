@@ -6,4 +6,4 @@ Each week has an Action Plan followed by a Reflection. Use **Week X Action Plan*
 
 The body is open dot grid for writing. Guidelines sit at the bottom. The Action Plan guideline asks me to choose work I can do that week and mark up to three priorities. The Reflection guideline asks what helped, what got in the way, and which unfinished tasks are worth carrying forward.
 
-Review the Week 1 pages to check the date range across the year boundary and the space available for writing.
+Review the Week 53 pages to check the date range across the year boundary and the space available for writing.

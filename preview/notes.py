@@ -10,8 +10,9 @@ No line repeats anywhere in the year.
 
 Keys in NOTES:
   ("month", m)          two lines for the Monthly Log of month m
-  ("plan", n)           two lines for Week n Action Plan
-  ("refl", n)           two lines for Week n Reflection
+  ("plan", n)           two lines for the n-th Action Plan (1 = Dec 28 - Jan 3, ISO week 53)
+  ("refl", n)           two lines for the n-th Reflection
+  ("future", part)      two lines for Future Log page 1, 2 or 3
   ("day", "YYYY-MM-DD") one line for a daily page
   ("projects",)         one line for the Projects index
   ("board", p)          two lines for Project p's board
@@ -266,6 +267,16 @@ REFL = {
          "Thank you for keeping this journal. See you on the first page of 2028."],
 }
 
+# ---------------------------------------------------------------- future log
+FUTURE = {
+    1: ["Plans for a later month go under that month. When the month begins, copy them into its log.",
+        "The future is allowed to change. Writing it down just makes it lighter to carry."],
+    2: ["Birthdays, trips, deadlines: give each one a line here and stop holding it in your head.",
+        "At the start of each month, read this page first. Then plan with the whole picture."],
+    3: ["Things for 2028 and beyond, and ideas with no date yet. Someday is a real place.",
+        "Next December, read this page first and carry what still matters into the new journal."],
+}
+
 # ---------------------------------------------------------------- projects
 PROJECTS = "A project earns a line when you'll open its board this month. Twelve is a ceiling, not a target."
 
@@ -301,7 +312,7 @@ DAYS = {
     1: [
         "A clean notebook. Write one line about how you want this year to feel.",
         "Rapid log: • for a task, a circle for an event, – for a note. Short lines, fast pen.",
-        "Sunday. Tonight the Week 1 reflection is waiting. Ten quiet minutes is plenty.",
+        "Sunday. Tonight the first reflection of the year is waiting. Ten quiet minutes is plenty.",
         "Monday. Look at this week's three stars before the inbox gets a vote.",
         "Write tasks as verbs. “Dentist” is a worry; “call the dentist” is a task.",
         "Midweek check: one thing done, one thing waiting, one thing let go. Balanced.",
@@ -695,6 +706,7 @@ NOTES.update({("month", m): v for m, v in MONTH.items()})
 NOTES.update({("plan", n): v for n, v in PLAN.items()})
 NOTES.update({("refl", n): v for n, v in REFL.items()})
 NOTES.update({("board", p): v for p, v in BOARD.items()})
+NOTES.update({("future", k): v for k, v in FUTURE.items()})
 for _m, _lines in DAYS.items():
     for _i, _line in enumerate(_lines):
         NOTES[("day", _dt.date(2027, _m, _i + 1).isoformat())] = _line

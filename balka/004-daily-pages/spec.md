@@ -4,7 +4,7 @@ Layout accepted on 2026-11-27. See the [Daily pages intent](intent.md) and the [
 
 ## Layout
 
-The title is the full month name and ordinal date, such as **January 1st**. The subtitle shows the weekday in grey and links to the week and month, as in **Friday · Week 1 · January**. Two unlabeled scales sit at the right of the subtitle row. Each scale has four empty circles, one per cell, with one empty cell between the scales. The body is open dot grid for tasks, events, and notes. One page note sits at the bottom, and it is different every day.
+The title is the full month name and ordinal date, such as **January 1st**. The subtitle shows the weekday in grey and links to the week and month, as in **Friday · Week 53 · January**. Two unlabeled scales sit at the right of the subtitle row. Each scale has four empty circles, one per cell, with one empty cell between the scales. The body is open dot grid for tasks, events, and notes. One page note sits at the bottom, and it is different every day.
 
 ## Navigation
 
@@ -18,4 +18,4 @@ The title is the full month name and ordinal date, such as **January 1st**. The 
 
 ## Review
 
-Use Jan 1 to confirm the Week 1 label and Sep 30 to check a long heading. Verify the links and the continuation-page workflow on Paper Pro.
+Use Jan 1 to confirm the Week 53 label and Sep 30 to check a long heading. Verify the links and the continuation-page workflow on Paper Pro.

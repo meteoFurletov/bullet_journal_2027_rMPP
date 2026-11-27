@@ -35,12 +35,13 @@ Every page uses the same header.
 
 | Page | Title | Subtitle |
 | --- | --- | --- |
-| Months & Weeks index | Months & Weeks | 2027 |
+| Months & Weeks index | Months & Weeks | 2027 · **Future Log** |
 | Days index | Days | January – June · **July – December** |
-| Monthly Log | January | 2027 · Weeks **1 2 3 4 5** |
-| Weekly plan | Week 1 Action Plan | Dec 28 – Jan 3 · **January** · **Reflection** |
-| Weekly reflection | Week 1 Reflection | Dec 28 – Jan 3 · **January** · **Action Plan** |
-| Daily page | January 1st | Friday · **Week 1** · **January**, with scales at the right |
+| Monthly Log | January | 2027 · Weeks **53 1 2 3 4** · **Future Log** |
+| Future Log | Future Log | The current part is grey, and the other parts are links: January – June · **July – December** · **2028 and later** |
+| Weekly plan | Week 53 Action Plan | Dec 28 – Jan 3 · **January** · **Reflection** |
+| Weekly reflection | Week 53 Reflection | Dec 28 – Jan 3 · **January** · **Action Plan** |
+| Daily page | January 1st | Friday · **Week 53** · **January**, with scales at the right |
 | Projects index | Projects | 12 boards |
 | Project board | Project 1 | Board · **Notes** |
 | Project notes | Project 1 | Notes 1 of 3 · **Board** |
@@ -75,7 +76,7 @@ Use Newsreader. Its two static instances are in `preview/fonts/` under the Open 
 - Titles use the full month name: **January 1st** and **January**.
 - Ranges use short month names. Repeat the month only when it changes: **May 10 – 16** and **Dec 28 – Jan 3**.
 - Weekdays appear in full in subtitles, as in **Friday**, and as initials in lists: **M T W T F S S**.
-- Weeks run Monday to Sunday. Week 1 runs Dec 28, 2026 – Jan 3, 2027. This numbering differs from ISO week numbers by one week throughout 2027.
+- Weeks run Monday to Sunday and use ISO week numbers, so they match phone and work calendars. The journal starts with Week 53, Dec 28, 2026 – Jan 3, 2027. Week 1 starts on Jan 4, and Week 52 ends on Jan 2, 2028. Links and page notes use the week's place in the journal, from 1 to 53, so the labels never collide.
 - In the index, a week belongs to the month of its first day in 2027. A Monthly Log lists every week that includes one of its days.
 
 ## 7. Rules and marks
@@ -101,6 +102,7 @@ The notes for every page were reviewed and accepted with Nikita on 2026-11-27.
 - **Months & Weeks.** It has three columns, each seven cells wide: January–April, May–August, and September–December. Months are on cell rows 6–9 under **Months**. Weeks start on cell row 12 under **Weeks**. Each week has a grey number and an ink date range. Four five-cell columns cannot fit the longest ranges, such as **Aug 30 – Sep 5**, in Newsreader.
 - **Days.** It shows six calendars in two columns, starting at columns 2 and 15. Each calendar is nine rows tall: the month, weekday initials, and six week rows. A grey week number to the left of each row opens that week's plan.
 - **Monthly Log.** It has two blocks of ten cells, with days 1–16 on the left and 17–31 on the right. A short month splits at half. Each day has a number cell, a weekday cell, and eight writing cells. A rule ends each week, except at the bottom of a block. **Goals** comes one row below the longer block. Each of the three goals has two rows.
+- **Future Log.** It has three pages. The first two each have six month headings in two columns of ten cells, three rows of months, and seven open rows under each heading. The third page has **2028** and **Someday**, each followed by open writing space.
 - **Weekly pages.** The body is open writing space.
 - **Daily page.** The body is open writing space. Two scales of four circles sit at the right of the subtitle row, with one cell between them.
 - **Projects index.** It has 12 slots, two cells each. A grey-ruled writing line follows each number. The number opens that board.
