@@ -84,11 +84,15 @@ Use Newsreader. There are five styles and no others.
 - Use a rule only to separate groups: the header, weeks in a Monthly Log, the Kanban columns, and the writing lines on the Projects index.
 - Circles for scales are 42 points across, about 4.6 mm, and centred in their cells. Their outline is ink and 2.5 points wide.
 
-## 8. Guidelines
+## 8. Page notes
 
-- Guidelines use the Note style and sit at the bottom. The last line is on cell row 32.
-- A page has at most two lines. Each line is one short sentence or two.
-- Pages that only show links or are meant for open writing have no guidelines: the indexes, daily pages, and notes pages.
+- Page notes use the Note style and sit at the bottom. The last line is on cell row 32.
+- Monthly Logs, weekly pages, and project boards have two lines. Daily pages and the Projects index have one. The indexes and notes pages have none.
+- Every page has its own notes. No line repeats anywhere in the year. The notes live in [`preview/notes.py`](../preview/notes.py), and [`preview/page-notes.md`](../preview/page-notes.md) lists them for reading.
+- The notes are useful first. They offer varied prompts, small method tips, nods to the calendar, and occasional public-domain quotes with accurate attributions.
+- Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching. The theme is balance.
+- August and September keep a steady, planned pace. October and November are the most encouraging. March 27 and December 25 are marked.
+- Each line must fit the content width in Newsreader with a 10% margin.
 
 ## 9. Page layouts on the shared rules
 

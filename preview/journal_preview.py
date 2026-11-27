@@ -134,7 +134,26 @@ def header(c, title, sub, current=None, extra=None):
     rule(c, LEFT, 4, RIGHT, 4)
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    from notes import NOTES
+except ImportError:
+    NOTES = {}
+
+
+def note(key, default):
+    """Page notes from notes.py, falling back to the plain default."""
+    v = NOTES.get(key, default)
+    return [v] if isinstance(v, str) else v
+
+
+TOO_WIDE = []
+
+
 def guidelines(c, lines):
+    for s in lines:
+        if width("note", s) > X(RIGHT) - X(LEFT):
+            TOO_WIDE.append(s)
     for i, s in enumerate(lines):
         text(c, "note", X(LEFT), GUIDE_LAST - len(lines) + 1 + i, s)
 
@@ -233,8 +252,8 @@ def page_month(c, m):
     text(c, "heading", X(LEFT), g, "Goals")
     for i in range(3):
         text(c, "meta", X(LEFT) + CELL / 2, g + 1 + 2 * i, str(i + 1), "center")
-    guidelines(c, ["Log events and deadlines beside their date. Keep each entry short.",
-                   "Write up to three goals for the month. Check them in each weekly reflection."])
+    guidelines(c, note(("month", m), ["Log events and deadlines beside their date. Keep each entry short.",
+                   "Write up to three goals for the month. Check them in each weekly reflection."]))
     c.showPage()
 
 
@@ -244,10 +263,11 @@ def page_week(c, n, kind):
     other = ("Reflection", f"w{n}r") if kind == "p" else ("Action Plan", f"w{n}p")
     header(c, f"Week {n} {'Action Plan' if kind == 'p' else 'Reflection'}",
            [(rng(week_start(n)), None), (MONTHS[m - 1], f"m{m}"), other])
-    guidelines(c, ["Write the work you can do this week. Mark up to three priorities."]
-               if kind == "p" else
-               ["What helped this week? What got in the way?",
-                "Carry the unfinished tasks still worth doing into next week's plan."])
+    guidelines(c, note(("plan" if kind == "p" else "refl", n),
+                       ["Write the work you can do this week. Mark up to three priorities."]
+                       if kind == "p" else
+                       ["What helped this week? What got in the way?",
+                        "Carry the unfinished tasks still worth doing into next week's plan."]))
     c.showPage()
 
 
@@ -260,6 +280,7 @@ def page_day(c, date):
     for start in (RIGHT - 9, RIGHT - 4):
         for k in range(4):
             c.circle(X(start + k) + CELL / 2, Y(3) - CELL / 2, CELL * 0.33, stroke=1, fill=0)
+    guidelines(c, note(("day", date.isoformat()), []))
     c.showPage()
 
 
@@ -270,7 +291,7 @@ def page_projects(c, n):
         r = BODY_TOP + 2 * i
         text(c, "label", X(LEFT) + CELL / 2, r + 1, str(i + 1), "center", dest=f"p{i + 1}b")
         rule(c, LEFT + 1, r + 2, RIGHT, r + 2)
-    guidelines(c, ["Write a project name on a line. Tap its number to open the board."])
+    guidelines(c, note(("projects",), ["Write a project name on a line. Tap its number to open the board."]))
     c.showPage()
 
 
@@ -288,8 +309,8 @@ def page_board(c, p):
             rule(c, col, BODY_TOP, col, GUIDE_LAST - 2)
         col += w
     rule(c, LEFT, BODY_TOP + 1, col, BODY_TOP + 1)
-    guidelines(c, ["Collect tasks in Backlog. Pull the ones to do soon into Next.",
-                   "Move tasks right with the lasso tool. Keep three tasks or fewer in Doing."])
+    guidelines(c, note(("board", p), ["Collect tasks in Backlog. Pull the ones to do soon into Next.",
+                                       "Move tasks right with the lasso tool. Keep three tasks or fewer in Doing."]))
     c.showPage()
 
 
@@ -320,5 +341,21 @@ def main(out):
     c.save()
 
 
+def sample(out):
+    """A spread of pages for reviewing the page notes."""
+    RENDERED.update(["projects", "m3", "m10", "m11", "m12", "w13p", "w44r", "w52p", "w52r",
+                     "d2027-03-27", "d2027-08-13", "d2027-10-14", "d2027-12-25", "p2b"])
+    c = canvas.Canvas(out, pagesize=(W, H))
+    c.setTitle("2027 bullet journal - page notes sample")
+    page_month(c, 3); page_month(c, 10); page_month(c, 11); page_month(c, 12)
+    page_week(c, 13, "p"); page_week(c, 44, "r"); page_week(c, 52, "p"); page_week(c, 52, "r")
+    for d in ("2027-03-27", "2027-08-13", "2027-10-14", "2027-12-25"):
+        page_day(c, dt.date.fromisoformat(d))
+    page_projects(c, 12); page_board(c, 2)
+    c.save()
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    (sample if "--notes-sample" in sys.argv else main)(sys.argv[1])
+    if TOO_WIDE:
+        print("Notes wider than the content area:", *TOO_WIDE, sep="\n  ", file=sys.stderr)
