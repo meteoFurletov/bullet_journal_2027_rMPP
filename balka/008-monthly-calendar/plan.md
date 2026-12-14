@@ -40,8 +40,50 @@ The scenarios in [`features/monthly-calendar-on-paper-pro.feature`](../../featur
 
 ## Checks
 
-The results go here when Build is done.
+Checked on 2026-12-15 against the working tree on top of commit `a1469af`, with reportlab 5.1.3.
+
+The repository has no scenario runner, so no Gherkin ran. Each scenario was checked with a throwaway script that is not in the repository. The script recorded every string, rule, circle, and link that three builds draw: this one, the build from `24b6ad7`, and the build from `2588345`. It also read this build's PDF with PyMuPDF.
+
+`features/monthly-calendar.feature`:
+
+| Scenarios | Result |
+| --- | --- |
+| Each month has one Monthly Log | Pass. Pages 7 to 18, January to December. |
+| Weekday initials head the seven day columns | Pass on all twelve months. |
+| A month has one row of boxes for each week | Pass. All twelve rows of the scenario's table. |
+| A day's number is in the top-left cell of its box | Pass. The thirteen examples, and all 365 days against the calendar. |
+| Every day of the month is on the calendar once | Pass on all twelve months. |
+| Boxes for days outside the month are empty | Pass on August. |
+| A rule runs above each week and below the last | Pass on all twelve months. 73 rules, as the design says. |
+| A day's box leaves eight cells for writing | Pass for January 13th. |
+| The weeks in the subtitle are the rows of the calendar | Pass on August. |
+| A day's number opens its daily page | Pass. The five examples in the PDF, and every day link against its date. |
+| A day's tap area is two cells wide and centred on its number | Pass for January 13th. |
+| No two tap areas on the calendar touch | Pass. 63 points apart in a week and 126 between weeks, on all twelve months. |
+| Only the day numbers can be tapped below the header | Pass. January has 40 links. |
+| Goals is in the same place in every month; the three goals sit side by side; three open rows and a blank row | Pass on all twelve months. |
+| Three notes say to write under the date | Pass. |
+| No other note changes; the two notes files agree | Pass. Both files differ from `24b6ad7` in the three named lines only, and only in that word. All 632 note lines are still different from one another. |
+| The header of a Monthly Log does not move | Pass on all twelve months. |
+| Every other page is unchanged | Pass. The other 526 pages draw the same text, rules, circles, and links in the same places as the build from `24b6ad7`. |
+
+`features/atelier-style.feature`, with the two scenarios the design replaced:
+
+| Scenarios | Result |
+| --- | --- |
+| Fonts, five type styles, four colours | Pass on all 538 pages. |
+| The journal keeps its pages and links | Pass. 538 pages and 3,550 links, each opening the same page as in the build from `2588345`. |
+| The layout does not move outside the Monthly Log bodies | Pass. |
+| A tap area keeps its size | Pass. |
+| The notes keep their words, except three monthly lines | Pass. |
+| Every note fits its line; a day number fits its cell | Pass. The October line is still the widest at 1,196 points. |
+
+The counts match the design: 133 warm grey rules, 861 strings in the Note style, and 6,642 strings in all. The PDF is 1,348,464 bytes; the design's mock-up was 1,348,462.
+
+Not rechecked here: the Atelier scenarios about cap heights, the dots, and a missing font. `page_month` is the only function that changed, and none of them depends on it.
+
+Not checked: anything on Paper Pro. The scenarios in `features/monthly-calendar-on-paper-pro.feature` are open.
 
 ## Departures from the plan
 
-None yet.
+None. The documents and the two scenarios were changed with the design's text, word for word.

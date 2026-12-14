@@ -25,7 +25,7 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 
 ### January
 
-- Log events and deadlines beside their date. Keep it short: future you only needs a hook.
+- Log events and deadlines under their date. Keep it short: future you only needs a hook.
 - Three goals for January. Pick ones that survive a cold Tuesday, not just a hopeful first week.
 
 ### February
@@ -55,12 +55,12 @@ Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching.
 
 ### July
 
-- Summer pages can be lighter. A word beside the date is still a record of the day.
+- Summer pages can be lighter. A word under the date is still a record of the day.
 - Goals for July: fewer and kinder. “Rest is not idleness.” — John Lubbock
 
 ### August
 
-- Summer days can have short entries. A word or two beside the date is still a record.
+- Summer days can have short entries. A word or two under the date is still a record.
 - September will try to rush you. Set three goals at your normal pace; steady beats sprinting.
 
 ### September

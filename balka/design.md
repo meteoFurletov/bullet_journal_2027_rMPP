@@ -1,6 +1,6 @@
 # Journal design
 
-Accepted on 2026-11-27. Type and colour changed to [Atelier](007-atelier-style/spec.md) on 2026-12-14; that change is not yet checked on Paper Pro. These rules apply to every page. A page design may add parts, but it may not change a rule. If a page needs a change, change the rule here and check every page again.
+Accepted on 2026-11-27. Type and colour changed to [Atelier](007-atelier-style/spec.md) on 2026-12-14; that change is not yet checked on Paper Pro. The Monthly Log became a calendar with the [monthly calendar design](008-monthly-calendar/spec.md); that change is not yet checked on Paper Pro either. These rules apply to every page. A page design may add parts, but it may not change a rule. If a page needs a change, change the rule here and check every page again.
 
 ## 1. Canvas and grid
 
@@ -103,7 +103,7 @@ Warm grey is not an Atelier token. Atelier's hairline border would vanish on e-i
 
 ## 8. Page notes
 
-The notes for every page were reviewed and accepted with Nikita on 2026-11-27.
+The notes for every page were reviewed and accepted with Nikita on 2026-11-27. Three Monthly Log notes changed "beside" to "under" with the [monthly calendar design](008-monthly-calendar/spec.md).
 
 - Page notes use the Note style and sit at the bottom. The last line is on cell row 32.
 - Monthly Logs, weekly pages, and project boards have two lines. Daily pages and the Projects index have one. The indexes and notes pages have none.
@@ -117,7 +117,7 @@ The notes for every page were reviewed and accepted with Nikita on 2026-11-27.
 
 - **Months & Weeks.** It has three columns, each seven cells wide: January–April, May–August, and September–December. Months are on cell rows 6–9 under **Months**. Weeks start on cell row 12 under **Weeks**. Each week has a grey number and an ink date range. Four five-cell columns would leave no gap after the longest ranges, such as **May 31 – Jun 6**.
 - **Days.** It shows six calendars in two columns, starting at columns 2 and 15. Each calendar is nine rows tall: the month, weekday initials, and six week rows. A grey week number to the left of each row opens that week's plan.
-- **Monthly Log.** It has two blocks of ten cells, with days 1–16 on the left and 17–31 on the right. A short month splits at half. Each day has a number cell, a weekday cell, and eight writing cells. A rule ends each week, except at the bottom of a block. **Goals** comes one row below the longer block. Each of the three goals has two rows.
+- **Monthly Log.** It is a calendar of seven day columns, Monday to Sunday, each three cells wide. Weekday initials are on cell row 5. Each week has a row three cells tall, starting on cell row 6, with a rule above each week and below the last. A day's number is centred in the top-left cell of its box and opens its daily page. **Goals** is on cell row 26 in every month. The three goals sit side by side on cell rows 27–29, each seven cells wide.
 - **Future Log.** It has three pages. The first two each have six month headings in two columns of ten cells, three rows of months, and seven open rows under each heading. The third page has **2028** and **Someday**, each followed by open writing space.
 - **Weekly pages.** The body is open writing space.
 - **Daily page.** The body is open writing space. Two scales of four circles sit at the right of the subtitle row, with one cell between them.
@@ -134,6 +134,7 @@ Each page design follows these rules and adds only what is specific to that page
 - [Daily page](004-daily-pages/spec.md)
 - [Project pages](005-project-pages/spec.md)
 - [Atelier style](007-atelier-style/spec.md)
+- [Monthly calendar](008-monthly-calendar/spec.md)
 
 ## Preview
 
@@ -141,4 +142,4 @@ Run `python3 preview/journal_preview.py bujo-2027.pdf` to build the whole linked
 
 ## Review
 
-Load the journal PDF on Paper Pro. Check that the links are easy to tap with a finger and that the 26-point notes are readable. Write a full week of entries in the Monthly Log to test the eight-cell writing rows. Then make the checks under [Check on Paper Pro](007-atelier-style/spec.md#check-on-paper-pro) in the Atelier style design.
+Load the journal PDF on Paper Pro. Check that the links are easy to tap with a finger and that the 26-point notes are readable. Write a full week of entries in a Monthly Log to test the three-cell boxes, and make the checks in [`features/monthly-calendar-on-paper-pro.feature`](../features/monthly-calendar-on-paper-pro.feature). Then make the checks under [Check on Paper Pro](007-atelier-style/spec.md#check-on-paper-pro) in the Atelier style design.

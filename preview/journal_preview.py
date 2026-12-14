@@ -277,6 +277,7 @@ def page_future(c, part):
 
 
 def page_month(c, m):
+    """Monthly Log: the month as a calendar, with three goals below it."""
     c.bookmarkPage(f"m{m}"); grid(c)
     weeks = [n for n in range(1, 54)
              if any((week_start(n) + dt.timedelta(days=k)).month == m and
@@ -288,22 +289,23 @@ def page_month(c, m):
         x = e + CELL * 0.75
     x = text(c, "meta", x - CELL * 0.75, 3, "  ·  ")
     text(c, "label", x, 3, "Future Log", dest="fl1" if m <= 6 else "fl2")
-    first = dt.date(2027, m, 1)
-    days = (first.replace(month=m % 12 + 1, year=2027 + m // 12) - first).days
-    split = (days + 1) // 2
-    for d in range(1, days + 1):
-        date = dt.date(2027, m, d)
-        block = LEFT if d <= split else LEFT + 11
-        r = BODY_TOP + (d - 1 if d <= split else d - split - 1)
-        text(c, "label", X(block) + CELL / 2, r, str(d), "center", dest="d" + date.isoformat())
-        text(c, "note", X(block + 1) + CELL / 2, r, "MTWTFSS"[date.weekday()], "center")
-        if date.weekday() == 6 and d not in (split, days):
-            rule(c, block, r + 1, block + 10, r + 1)
-    g = BODY_TOP + split + 1
+    # A calendar: seven day columns of three cells, Monday to Sunday, and one row of boxes per week.
+    for d, initial in enumerate("MTWTFSS"):
+        text(c, "note", X(LEFT + 3 * d) + CELL / 2, BODY_TOP, initial, "center")
+    for k, n in enumerate(weeks):                 # the rows are the weeks of the subtitle, in order
+        r = BODY_TOP + 1 + 3 * k
+        rule(c, LEFT, r, RIGHT, r)
+        for d in range(7):
+            date = week_start(n) + dt.timedelta(days=d)
+            if date.month == m and date.year == 2027:   # boxes outside the month stay empty
+                text(c, "label", X(LEFT + 3 * d) + CELL / 2, r, str(date.day), "center",
+                     dest="d" + date.isoformat())
+    rule(c, LEFT, BODY_TOP + 1 + 3 * len(weeks), RIGHT, BODY_TOP + 1 + 3 * len(weeks))
+    g = 26                                         # Goals sits on the same row in every month
     text(c, "heading", X(LEFT), g, "Goals")
-    for i in range(3):
-        text(c, "meta", X(LEFT) + CELL / 2, g + 1 + 2 * i, str(i + 1), "center")
-    guidelines(c, note(("month", m), ["Log events and deadlines beside their date. Keep each entry short.",
+    for i in range(3):                             # three goals side by side, seven cells each
+        text(c, "meta", X(LEFT + 7 * i) + CELL / 2, g + 1, str(i + 1), "center")
+    guidelines(c, note(("month", m), ["Log events and deadlines under their date. Keep each entry short.",
                    "Write up to three goals for the month. Check them in each weekly reflection."]))
     c.showPage()
 

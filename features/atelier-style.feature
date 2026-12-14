@@ -84,19 +84,22 @@ Feature: The journal PDF looks like Atelier
     And the journal has 3,550 links
     And every link opens the same page as the same link in the old journal
 
-  Scenario: The layout does not move
-    Then every text on every page is in the same cell row as in the old journal
-    And every text that starts or ends on a dot column does so on the same dot column as in the old journal
-    And every centred number is centred in the same cell as in the old journal
-    And every rule and circle is in the same place as in the old journal
+  Scenario: The layout does not move outside the Monthly Log bodies
+    Then on every page except the twelve Monthly Logs, every text is in the same cell row as in the old journal
+    And on those pages every text that starts or ends on a dot column does so on the same dot column as in the old journal
+    And on those pages every centred number is centred in the same cell as in the old journal
+    And on those pages every rule and circle is in the same place as in the old journal
+    And on each Monthly Log the title, the global links, the subtitle, the header rule, and the two note lines are in the same place as in the old journal
 
   Scenario: A tap area keeps its size
     When I open the page "January Monthly Log"
     Then the tap area of the day number "1" is 63 points tall and at least 126 points wide
 
-  Scenario: The notes keep their words
-    Then "preview/notes.py" is the same file as in commit 2588345
-    And "preview/page-notes.md" is the same file as in commit 2588345
+  Scenario: The notes keep their words, except three monthly lines
+    Then "preview/notes.py" differs from the file in commit 2588345 in three lines only
+    And "preview/page-notes.md" differs from the file in commit 2588345 in three lines only
+    And those lines are the first note of January, of July, and of August
+    And each reads as "features/monthly-calendar.feature" gives it
 
   # Fit
 

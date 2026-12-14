@@ -21,7 +21,7 @@ import datetime as _dt
 
 # ---------------------------------------------------------------- months
 MONTH = {
-    1: ["Log events and deadlines beside their date. Keep it short: future you only needs a hook.",
+    1: ["Log events and deadlines under their date. Keep it short: future you only needs a hook.",
         "Three goals for January. Pick ones that survive a cold Tuesday, not just a hopeful first week."],
     2: ["Short month, same amount of life. Log the days lightly and leave white space where it falls.",
         "Three goals: one to stretch you, one to steady you, one just for joy. Balance starts on paper."],
@@ -33,9 +33,9 @@ MONTH = {
         "Set goals that leave room to be outside. Work expands to fill time; sunlight doesn't wait."],
     6: ["Halfway through the year. Log plainly. This month's page is a checkpoint, not an exam.",
         "Three goals for June: finish one thing, keep one habit, and rest on purpose."],
-    7: ["Summer pages can be lighter. A word beside the date is still a record of the day.",
+    7: ["Summer pages can be lighter. A word under the date is still a record of the day.",
         "Goals for July: fewer and kinder. “Rest is not idleness.” — John Lubbock"],
-    8: ["Summer days can have short entries. A word or two beside the date is still a record.",
+    8: ["Summer days can have short entries. A word or two under the date is still a record.",
         "September will try to rush you. Set three goals at your normal pace; steady beats sprinting."],
     9: ["September starts fast. Log the deadlines, then notice which ones are truly yours.",
         "Goals at your usual pace. “Adopt the pace of nature: her secret is patience.” — Emerson"],
