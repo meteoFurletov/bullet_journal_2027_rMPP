@@ -69,11 +69,27 @@ The repository has no scenario runner, so no Gherkin ran. Each scenario in `feat
 | A tap area keeps its size | Pass. The narrowest tap area in the journal is 126 points wide. |
 | The notes keep their words | Pass. Both files are identical to commit `2588345`. |
 | Every note fits its line | Pass. The widest line is the October line at 1,196 points. The next is 1,184. The build prints no warning. |
-| The longest title, week range, daily subtitle, and day number fit | Pass. The widths match the design's table to the point. |
+| The longest title, week range, daily subtitle, and day number fit | Pass. See the widths below. |
 | The fonts folder holds the Atelier fonts and their licences | Pass. |
 | A missing font stops the build | Pass. With `Lexend-Medium.ttf` moved away the build names it, exits, and writes no file. |
 
-Every character the journal draws has a glyph in its font. The PDF is 1.35 MB.
+Every character the journal draws has a glyph in its font. The PDF is 1.35 MB. The build used reportlab 5.1.3.
+
+The design's table, measured again with the fonts in the repository. Seven rows match the design. Two are narrower than it says, so everything fits.
+
+| Page | Tightest text | Design (pt) | Measured (pt) | Room (pt) |
+| --- | --- | ---: | ---: | ---: |
+| Every page | Title **Week 30 Action Plan** plus the global links | 1,237 | 1,236 | 1,323 |
+| Months & Weeks | Week range **May 31 – Jun 6** | 250 | 250 | 378 |
+| Days | Heading **September** | 219 | 219 | 504 |
+| Monthly Log | August subtitle, with six weeks | 959 | 959 | 1,323 |
+| Monthly Log | Day number **24** | 40 | 40 | 63 |
+| Future Log | Subtitle, on its three pages | 880 | 874 to 875 | 1,323 |
+| Daily page | Subtitle for Wednesday, September 22nd, before the scales | 613 | 613 | 756 |
+| Project board | Heading **Backlog** | 163 | 163 | 315 |
+| Pages with notes | Widest of 632 lines | 1,196 | 1,196 | 1,204 |
+
+The design's 880 for the Future Log counted all three parts of the subtitle as links. The current part is grey and one weight lighter, so the real width is smaller.
 
 Not checked: anything on Paper Pro. The scenarios in `features/atelier-style-on-paper-pro.feature` are still open.
 
@@ -84,3 +100,6 @@ Not checked: anything on Paper Pro. The scenarios in `features/atelier-style-on-
 - **Instance names.** The Lexend files were made with `--update-name-table`, so each file names its own weight.
 - **Helvetica.** reportlab names Helvetica in every PDF unless the canvas starts in another font. The canvas now starts in Lexend Regular, so the PDF names only the four fonts.
 - **Shared design.** The first line of `balka/design.md` now says when type and colour changed, and its list of page designs links to the Atelier design.
+- **Section 3 of the shared design.** The design says section 3 does not change. One sentence in it did: the link for the current section "is grey" became "uses Meta". The design's type rules require this, so the shared design is right and the design's list of sections was one short.
+
+The last departure and the table of widths were added after [Test](test.md) found them missing.
