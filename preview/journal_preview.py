@@ -1,13 +1,12 @@
 """2027 bullet journal - unified design system preview (cell-centred version).
 
 Every page is built from the same parts: grid, header, body, guidelines.
-Uses Newsreader from preview/fonts/ (static Regular and SemiBold .ttf files).
-Without them it falls back to Crimson Text, which stands in for layout checks.
+Type and colour follow Atelier: Libre Caslon Display for titles, Lexend for
+everything else, both read from preview/fonts/. A missing font stops the build.
 
 Usage: python3 preview/journal_preview.py preview/bujo-2027-design-preview.pdf
 """
 import datetime as dt
-import glob
 import os
 import sys
 
@@ -24,36 +23,48 @@ LEFT, RIGHT = 2, 23               # content columns (dot columns)
 BODY_TOP = 5                      # first body cell row
 GUIDE_LAST = 32                   # last guideline cell row (cell 33 = margin)
 
-def find_fonts():
+FONT_FILES = {                     # name used in STYLE -> file in preview/fonts/
+    "Display":  "LibreCaslonDisplay-Regular.ttf",
+    "Regular":  "Lexend-Regular.ttf",
+    "Medium":   "Lexend-Medium.ttf",
+    "SemiBold": "Lexend-SemiBold.ttf",
+}
+CAP = {}                           # cap height / size, read from each font
+
+
+def load_fonts():
+    """Register the Atelier fonts. A stand-in would hide a wrong build, so a missing file stops it."""
     here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
-    files = [f for f in glob.glob(os.path.join(here, "*.ttf")) if "Italic" not in f]
-    reg = [f for f in files if "Newsreader" in f and f.endswith("-Regular.ttf")]
-    semi = [f for f in files if "Newsreader" in f and f.endswith("-SemiBold.ttf")]
-    if reg and semi:
-        return sorted(reg)[0], sorted(semi)[0]
-    crimson = "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/"
-    print("Newsreader not found in preview/fonts/, using Crimson Text instead.", file=sys.stderr)
-    return crimson + "CrimsonText-Regular.ttf", crimson + "CrimsonText-SemiBold.ttf"
+    missing = [f for f in FONT_FILES.values() if not os.path.isfile(os.path.join(here, f))]
+    if missing:
+        sys.exit("Missing from preview/fonts/: " + ", ".join(missing) + ". No journal was written.")
+    for name, f in FONT_FILES.items():
+        pdfmetrics.registerFont(TTFont(name, os.path.join(here, f)))
+        CAP[name] = pdfmetrics.getFont(name).face.capHeight / 1000
 
 
-_REG, _SEMI = find_fonts()
-pdfmetrics.registerFont(TTFont("Reg", _REG))
-pdfmetrics.registerFont(TTFont("Semi", _SEMI))
-_CAP_FROM_FONT = pdfmetrics.getFont("Reg").face.capHeight / 1000
-CAP = _CAP_FROM_FONT               # cap height / size, read from the font
+load_fonts()
 
-INK = (0.13, 0.13, 0.13)
-GREY = (0.45, 0.45, 0.45)
-DOTC = (0.60, 0.60, 0.60)
-RULE = (0.60, 0.60, 0.60)
+
+def rgb(h):
+    return tuple(int(h[i:i + 2], 16) / 255 for i in (1, 3, 5))
+
+
+INK = rgb("#2B2620")               # Atelier ink
+GREY = rgb("#6F665A")              # Atelier muted
+WARM = rgb("#9C9488")              # dots and rules: today's contrast, Grey's hue
+ACCENT = rgb("#CC5E3C")            # Atelier terracotta: the header rule, one accent per page
+DOTC = WARM
+RULE = WARM
 
 STYLE = {                          # font, size, colour
-    "title":   ("Semi", 84, INK),
-    "heading": ("Semi", 46, INK),
-    "label":   ("Reg", 38, INK),
-    "meta":    ("Reg", 38, GREY),
-    "note":    ("Reg", 30, GREY),
+    "title":   ("Display", 96, INK),
+    "heading": ("SemiBold", 40, INK),
+    "label":   ("Medium", 34, INK),
+    "meta":    ("Regular", 34, GREY),
+    "note":    ("Regular", 26, GREY),
 }
+NOTE_MARGIN = 0.09                 # a note leaves this share of the content width free
 
 WEEK1 = dt.date(2026, 12, 28)
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
@@ -80,7 +91,7 @@ def text(c, style, x, row, s, align="left", rows=1, dest=None):
     f, size, col = STYLE[style]
     c.setFillColorRGB(*col)
     c.setFont(f, size)
-    base = Y(row) - rows * CELL / 2 - size * CAP / 2
+    base = Y(row) - rows * CELL / 2 - size * CAP[f] / 2
     w = pdfmetrics.stringWidth(s, f, size)
     x0 = {"left": x, "right": x - w, "center": x - w / 2}[align]
     c.drawString(x0, base, s)
@@ -96,8 +107,8 @@ def tap(c, x0, x1, row, rows, dest):
         c.linkAbsolute("", dest, (x0 - pad, Y(row + rows), x1 + pad, Y(row)), thickness=0)
 
 
-def rule(c, col0, row0, col1, row1, w=2):
-    c.setStrokeColorRGB(*RULE)
+def rule(c, col0, row0, col1, row1, w=2, colour=RULE):
+    c.setStrokeColorRGB(*colour)
     c.setLineWidth(w)
     c.line(X(col0), Y(row0), X(col1), Y(row1))
 
@@ -126,10 +137,10 @@ def header(c, title, sub, current=None, extra=None):
     x = X(RIGHT)
     for name, dest in reversed([("Index", "index"), ("Days", "days1"), ("Projects", "projects")]):
         cur = name == current
-        f, size, _ = STYLE["label"]
-        c.setFillColorRGB(*(GREY if cur else INK))
+        f, size, colour = STYLE["meta" if cur else "label"]   # the current section is information
+        c.setFillColorRGB(*colour)
         c.setFont(f, size)
-        base = Y(1) - CELL - STYLE["title"][1] * CAP / 2
+        base = Y(1) - CELL - STYLE["title"][1] * CAP[STYLE["title"][0]] / 2
         w = pdfmetrics.stringWidth(name, f, size)
         c.drawString(x - w, base, name)
         if not cur:
@@ -143,7 +154,7 @@ def header(c, title, sub, current=None, extra=None):
         x = text(c, "label" if dest else "meta", x, 3, s, dest=dest)
     if extra:
         extra(c, x)
-    rule(c, LEFT, 4, RIGHT, 4)
+    rule(c, LEFT, 4, RIGHT, 4, w=3, colour=ACCENT)
 
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -164,7 +175,7 @@ TOO_WIDE = []
 
 def guidelines(c, lines):
     for s in lines:
-        if width("note", s) > X(RIGHT) - X(LEFT):
+        if width("note", s) > (X(RIGHT) - X(LEFT)) * (1 - NOTE_MARGIN):
             TOO_WIDE.append(s)
     for i, s in enumerate(lines):
         text(c, "note", X(LEFT), GUIDE_LAST - len(lines) + 1 + i, s)
@@ -370,7 +381,7 @@ def main(out):
     RENDERED.update("d" + d.isoformat() for d in days)
     RENDERED.update(f"p{p}b" for p in range(1, 13))
     RENDERED.update(f"p{p}n{i}" for p in range(1, 13) for i in range(1, NOTES_PAGES + 1))
-    c = canvas.Canvas(out, pagesize=(W, H))
+    c = canvas.Canvas(out, pagesize=(W, H), initialFontName="Regular")
     c.setTitle("2027 bullet journal")
     page_index(c)
     page_days(c, 1); page_days(c, 2)
@@ -394,7 +405,7 @@ def sample(out):
     """A spread of pages for reviewing the page notes."""
     RENDERED.update(["projects", "m3", "m10", "m11", "m12", "w13p", "w44r", "w52p", "w52r",
                      "d2027-03-27", "d2027-08-13", "d2027-10-14", "d2027-12-25", "p2b"])
-    c = canvas.Canvas(out, pagesize=(W, H))
+    c = canvas.Canvas(out, pagesize=(W, H), initialFontName="Regular")
     c.setTitle("2027 bullet journal - page notes sample")
     page_month(c, 3); page_month(c, 10); page_month(c, 11); page_month(c, 12)
     page_week(c, 13, "p"); page_week(c, 44, "r"); page_week(c, 52, "p"); page_week(c, 52, "r")
@@ -407,4 +418,4 @@ def sample(out):
 if __name__ == "__main__":
     (sample if "--notes-sample" in sys.argv else main)(sys.argv[1])
     if TOO_WIDE:
-        print("Notes wider than the content area:", *TOO_WIDE, sep="\n  ", file=sys.stderr)
+        print("Notes wider than the content area less its margin:", *TOO_WIDE, sep="\n  ", file=sys.stderr)

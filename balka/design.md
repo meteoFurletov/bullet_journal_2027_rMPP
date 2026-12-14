@@ -1,13 +1,13 @@
 # Journal design
 
-Accepted on 2026-11-27. These rules apply to every page. A page design may add parts, but it may not change a rule. If a page needs a change, change the rule here and check every page again.
+Accepted on 2026-11-27. Type and colour changed to [Atelier](007-atelier-style/spec.md) on 2026-12-14; that change is not yet checked on Paper Pro. These rules apply to every page. A page design may add parts, but it may not change a rule. If a page needs a change, change the rule here and check every page again.
 
 ## 1. Canvas and grid
 
 - The canvas is 1620 × 2160 PDF points, as in 2026.
 - Every page has the same dot grid with 63-point spacing, about 7 mm on Paper Pro. Monthly Logs use it too.
 - The grid is centred on the canvas. The first dot sits 22.5 points from the left edge and 9 points from the top edge. This gives 26 dot columns (0–25) and 35 dot rows (0–34), with equal margins on both sides.
-- Dots are 2.2 points in radius and mid-grey.
+- Dots are 2.2 points in radius and warm grey.
 - The space between four dots is a **cell**. Cells are the unit for all layout.
 
 ## 2. Page zones
@@ -29,7 +29,7 @@ The body starts at cell row 5 on every page. Cell row 4 stays empty, so the head
 Every page uses the same header.
 
 - **Title.** Left-aligned on column 2 and centred in cell rows 1–2.
-- **Global links.** **Index**, **Days**, and **Projects**, right-aligned to column 23 and placed on the title baseline. One cell separates each link. They appear in this order on every page. The link for the current section is grey and cannot be tapped.
+- **Global links.** **Index**, **Days**, and **Projects**, right-aligned to column 23 and placed on the title baseline. One cell separates each link. They appear in this order on every page. The link for the current section uses Meta and cannot be tapped.
 - **Subtitle.** On cell row 3. It gives context and links within the journal. Separate its parts with a grey middle dot.
 - **Header rule.** On dot row 4 from column 2 to column 23.
 
@@ -50,24 +50,39 @@ Bold marks a link.
 
 ## 4. Type
 
-Use Newsreader. Its two static instances are in `preview/fonts/` under the Open Font License. Regular uses weight 400 at optical size 12, and SemiBold uses weight 600 at optical size 20. They come from the variable font in [Google Fonts](https://github.com/google/fonts/tree/main/ofl/newsreader). There are five styles and no others.
+Use Libre Caslon Display for titles and Lexend for everything else, as [Atelier](https://github.com/meteoFurletov/meteofurletov-website/blob/main/src/styles/atelier/GUIDELINES.md) does. The font files are in `preview/fonts/` under the Open Font License, and [its README](../preview/fonts/README.md) names their sources. There are five styles and no others.
 
 | Style | Font | Size (pt) | Colour | Used for |
 | --- | --- | ---: | --- | --- |
-| Title | Semibold | 84 | Ink | One per page |
-| Heading | Semibold | 46 | Ink | Sections: Months, Weeks, Goals, calendar months, and Backlog, Next, Doing, and Done |
-| Label | Regular | 38 | Ink | Links: global links, dates, week ranges, day numbers |
-| Meta | Regular | 38 | Grey | Information: subtitle text, week numbers in the index, goal numbers |
-| Note | Regular | 30 | Grey | Guidelines, weekday initials, calendar week numbers |
+| Title | Libre Caslon Display Regular | 96 | Ink | One per page |
+| Heading | Lexend SemiBold | 40 | Ink | Sections: Months, Weeks, Goals, calendar months, and Backlog, Next, Doing, and Done |
+| Label | Lexend Medium | 34 | Ink | Links: global links, dates, week ranges, day numbers |
+| Meta | Lexend Regular | 34 | Grey | Information: subtitle text, week numbers in the index, goal numbers, the current section's link |
+| Note | Lexend Regular | 26 | Grey | Guidelines, weekday initials, calendar week numbers |
 
-- **Ink** is 13% black. **Grey** is 45% black.
-- Text is optically centred in its cell. Its cap height is centred between the cell's two dot rows. A title is centred in a band of two cells.
+- A link differs from information in two ways: it is ink, and it is one weight heavier.
+- Caslon Display is used only for the title. Atelier allows it from 40 CSS pixels up, which is about 95 points on Paper Pro. It has one weight.
+- Letter spacing is the font's own.
+- Text is optically centred in its cell. Its cap height is centred between the cell's two dot rows. The cap height comes from the text's own font. A title is centred in a band of two cells.
 - Left-aligned text starts on a dot column. Right-aligned text ends on a dot column. Centred numbers are centred in their cell.
 - Text on the same row shares one baseline.
 
+### Colour
+
+The journal uses four colours on a white page. The page has no background fill.
+
+| Name | Value | Atelier token | Used for |
+| --- | --- | --- | --- |
+| Ink | `#2B2620` | `--atelier-ink` | Title, Heading, Label, scale circles |
+| Grey | `#6F665A` | `--atelier-muted` | Meta, Note |
+| Warm grey | `#9C9488` | None | Dots and every rule except the header rule |
+| Terracotta | `#CC5E3C` | `--atelier-terracotta` | The header rule |
+
+Warm grey is not an Atelier token. Atelier's hairline border would vanish on e-ink, so warm grey keeps the contrast of the earlier mid-grey dots and takes its hue from Grey. No other colour appears on any page.
+
 ## 5. Links
 
-- **Regular ink text can be tapped. Grey text cannot.** Headings are never links.
+- **Ink text in the Label style can be tapped. Grey text cannot.** Headings are never links. The grey week numbers on the two indexes are the exception: they open their week.
 - A tap area fills the full height of the text's cell and is at least two cells wide, about 14 × 7 mm.
 - Every page can reach the Months & Weeks index, the Days index, and the Projects index in one tap.
 
@@ -81,7 +96,8 @@ Use Newsreader. Its two static instances are in `preview/fonts/` under the Open 
 
 ## 7. Rules and marks
 
-- Every rule is 2 points wide, mid-grey, and drawn on dot rows or dot columns.
+- The header rule is terracotta and 3 points wide. It is the one accent on the page.
+- Every other rule is 2 points wide and warm grey. All rules are drawn on dot rows or dot columns.
 - Use a rule only to separate groups: the header, weeks in a Monthly Log, the Kanban columns, and the writing lines on the Projects index.
 - Circles for scales are 42 points across, about 4.6 mm, and centred in their cells. Their outline is ink and 2.5 points wide.
 
@@ -95,11 +111,11 @@ The notes for every page were reviewed and accepted with Nikita on 2026-11-27.
 - The notes are useful first. They offer varied prompts, small method tips, nods to the calendar, and occasional public-domain quotes with accurate attributions.
 - Voice: mostly a wise friend, with dry humour, stoic calm, and a little coaching. The theme is balance.
 - August and September keep a steady, planned pace. October and November are the most encouraging. March 27 and December 25 are marked.
-- Each line must fit the content width in Newsreader with a 10% margin.
+- Each line must fit the content width in Lexend Regular at 26 points with a 9% margin, which is 1,204 points.
 
 ## 9. Page layouts on the shared rules
 
-- **Months & Weeks.** It has three columns, each seven cells wide: January–April, May–August, and September–December. Months are on cell rows 6–9 under **Months**. Weeks start on cell row 12 under **Weeks**. Each week has a grey number and an ink date range. Four five-cell columns cannot fit the longest ranges, such as **Aug 30 – Sep 5**, in Newsreader.
+- **Months & Weeks.** It has three columns, each seven cells wide: January–April, May–August, and September–December. Months are on cell rows 6–9 under **Months**. Weeks start on cell row 12 under **Weeks**. Each week has a grey number and an ink date range. Four five-cell columns would leave no gap after the longest ranges, such as **May 31 – Jun 6**.
 - **Days.** It shows six calendars in two columns, starting at columns 2 and 15. Each calendar is nine rows tall: the month, weekday initials, and six week rows. A grey week number to the left of each row opens that week's plan.
 - **Monthly Log.** It has two blocks of ten cells, with days 1–16 on the left and 17–31 on the right. A short month splits at half. Each day has a number cell, a weekday cell, and eight writing cells. A rule ends each week, except at the bottom of a block. **Goals** comes one row below the longer block. Each of the three goals has two rows.
 - **Future Log.** It has three pages. The first two each have six month headings in two columns of ten cells, three rows of months, and seven open rows under each heading. The third page has **2028** and **Someday**, each followed by open writing space.
@@ -117,11 +133,12 @@ Each page design follows these rules and adds only what is specific to that page
 - [Weekly pages](003-weekly-reflections-and-plans/spec.md)
 - [Daily page](004-daily-pages/spec.md)
 - [Project pages](005-project-pages/spec.md)
+- [Atelier style](007-atelier-style/spec.md)
 
 ## Preview
 
-Run `python3 preview/journal_preview.py bujo-2027.pdf` to build the whole linked journal. The script uses Newsreader from `preview/fonts/`. Add `--notes-sample` to render only a few pages for reviewing page notes.
+Run `python3 preview/journal_preview.py bujo-2027.pdf` to build the whole linked journal. The script uses Libre Caslon Display and Lexend from `preview/fonts/` and stops if one is missing. Add `--notes-sample` to render only a few pages for reviewing page notes.
 
 ## Review
 
-Load the journal PDF on Paper Pro. Check that the links are easy to tap with a finger and that the 30-point notes are readable. Write a full week of entries in the Monthly Log to test the eight-cell writing rows.
+Load the journal PDF on Paper Pro. Check that the links are easy to tap with a finger and that the 26-point notes are readable. Write a full week of entries in the Monthly Log to test the eight-cell writing rows. Then make the checks under [Check on Paper Pro](007-atelier-style/spec.md#check-on-paper-pro) in the Atelier style design.
