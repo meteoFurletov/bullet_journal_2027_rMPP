@@ -1,6 +1,6 @@
 # Journal design
 
-Accepted on 2026-11-27. Type and colour changed to [Atelier](007-atelier-style/spec.md) on 2026-12-14. Nikita looked at that change on Paper Pro on 2026-12-15 and reported no failure. The Monthly Log became a calendar with the [monthly calendar design](008-monthly-calendar/spec.md); that change is not yet checked on Paper Pro either. These rules apply to every page. A page design may add parts, but it may not change a rule. If a page needs a change, change the rule here and check every page again.
+Accepted on 2026-11-27. Type and colour changed to [Atelier](007-atelier-style/spec.md) on 2026-12-14. Nikita looked at that change on Paper Pro on 2026-12-15 and reported no failure. The Monthly Log became a calendar with the [monthly calendar design](008-monthly-calendar/spec.md). Nikita looked at that change on Paper Pro on 2026-12-15 as well and reported no failure. These rules apply to every page. A page design may add parts, but it may not change a rule. If a page needs a change, change the rule here and check every page again.
 
 ## 1. Canvas and grid
 
