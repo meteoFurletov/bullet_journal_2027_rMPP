@@ -67,23 +67,41 @@ The repository has no scenario runner, so no Gherkin ran. Each scenario was chec
 | The header of a Monthly Log does not move | Pass on all twelve months. |
 | Every other page is unchanged | Pass. The other 526 pages draw the same text, rules, circles, and links in the same places as the build from `24b6ad7`. |
 
-`features/atelier-style.feature`, with the two scenarios the design replaced:
+`features/atelier-style.feature`, with the two scenarios the design replaced. All 23 scenarios are listed. The first fourteen were checked with the build. The last nine were checked on 2026-12-15 against commit `ba13f53`, after [Test](test.md) found that they had no recorded result.
 
-| Scenarios | Result |
+| Scenario | Result |
 | --- | --- |
-| Fonts, five type styles, four colours | Pass on all 538 pages. |
+| The journal embeds only the Atelier fonts | Pass. |
+| Each type style has one font, size, and colour | Pass. **Goals** on the January Monthly Log is still a Heading. |
+| The journal has five type styles and no others | Pass on all 538 pages. |
+| The link for the current section is information | Pass. No header changed from the build from `24b6ad7`. |
+| The header rule is the one accent | Pass. One terracotta rule on each Monthly Log, and the other pages are unchanged. |
+| Every other rule is warm grey | Pass. All 133 other rules are warm grey and 2 points wide. |
+| The scale circles take the new ink | Pass. The daily pages are unchanged from the build from `24b6ad7`. |
+| The page stays white | Pass. Only the four colours appear on all 538 pages. |
 | The journal keeps its pages and links | Pass. 538 pages and 3,550 links, each opening the same page as in the build from `2588345`. |
 | The layout does not move outside the Monthly Log bodies | Pass. |
-| A tap area keeps its size | Pass. |
+| A tap area keeps its size | Pass. Day **1** on the January Monthly Log is 126 by 63 points. |
 | The notes keep their words, except three monthly lines | Pass. |
-| Every note fits its line; a day number fits its cell | Pass. The October line is still the widest at 1,196 points. |
+| Every note fits its line | Pass. The October line is still the widest at 1,196 points. The build prints no warning. |
+| A day number fits its cell | Pass. **24** is 40 points wide. |
+| A title is centred by the cap height of Caslon Display | Pass. 29.88 points above and below. |
+| Other text is centred by the cap height of Lexend | Pass. 17.50 points above and below. |
+| Global links sit on the title baseline | Pass. |
+| The dots are warm grey | Pass. 910 dots on each of the 538 pages. |
+| The longest title clears the global links | Pass. The gap is 86.55 points. |
+| The longest week range stays in its column | Pass. It ends 128.44 points before the next column. |
+| The longest daily subtitle clears the scales | Pass. It ends 154.06 points before the first circle. |
+| The fonts folder holds the Atelier fonts and their licences | Pass. |
+| A missing font stops the build | Pass. Checked in a copy outside the repository. |
 
-The counts match the design: 133 warm grey rules, 861 strings in the Note style, and 6,642 strings in all. The PDF is 1,348,464 bytes; the design's mock-up was 1,348,462.
-
-Not rechecked here: the Atelier scenarios about cap heights, the dots, and a missing font. `page_month` is the only function that changed, and none of them depends on it.
+Two counts match the design: 133 warm grey rules and 861 strings in the Note style. The journal draws 6,642 strings in all, down from 6,923, because the Monthly Logs have 84 weekday initials where they had 365. The design gives no total. The PDF is 1,348,464 bytes; the design's mock-up was 1,348,462.
 
 Not checked: anything on Paper Pro. The scenarios in `features/monthly-calendar-on-paper-pro.feature` are open.
 
 ## Departures from the plan
 
-None. The documents and the two scenarios were changed with the design's text, word for word.
+- **Nine Atelier scenarios were checked late.** The plan says Build checks every scenario of both feature files. With the build, nine scenarios in `features/atelier-style.feature` were left out, on the grounds that `page_month` is the only function that changed. Test found the gap, and the nine were then checked against commit `ba13f53`. All hold.
+- **A count was credited to the design.** The first record said the total of 6,642 strings matched the design. The design gives no total. The Checks section now says so.
+
+The documents and the two scenarios were changed with the design's text, word for word.
